@@ -1,0 +1,9 @@
+/* A separate first-screen mock-up: equal outer edges, lighter masonry. */
+@media(min-width:900px){
+ #экран-1{--refined-gutter:clamp(24px,4vw,64px);padding-left:var(--refined-gutter)!important;padding-right:var(--refined-gutter)!important}
+ #экран-1>.блок__внутри{width:100%!important;max-width:none!important;margin-left:0!important;margin-right:0!important}
+ #экран-1 .первый-экран__текст{padding-left:0!important;padding-right:0!important;min-width:0}
+ #экран-1 .первый-экран__действие{justify-content:flex-start!important}
+ #экран-1 .первый-экран__действие .кнопка--главная{transform-origin:left center!important;max-width:100%;box-sizing:border-box}
+ #экран-1 .первый-экран__картинка{justify-self:end!important;margin-left:0!important;margin-right:0!important}
+}

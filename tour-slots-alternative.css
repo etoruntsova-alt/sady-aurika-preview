@@ -1,0 +1,1333 @@
+#экран-06 .шапка6 .кикер {
+  background: var(--цвет-тёмный-фон) !important;
+}
+
+#экран-05 .история__карточка h4 {
+  margin: 16px 0 0;
+  width: 100%;
+}
+
+#экран-05 .история__карточка .history-topic-button,
+#экран-06 .лента-вк .запись__ссылка,
+.preview-kiln-page #экран-03 .г-кнопка,
+.preview-kiln-page #экран-07 .кн-карточка > .кнопка {
+  background: var(--цвет-фон-карточки) !important;
+  color: var(--цвет-текст) !important;
+  border-radius: var(--кнопка-радиус) !important;
+  border-color: transparent !important;
+  box-shadow: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 100%;
+  height: 88px;
+  min-height: 88px;
+  padding: 12px 16px;
+  text-align: center;
+  white-space: normal;
+  text-wrap: balance;
+  line-height: 1.3;
+  cursor: pointer;
+}
+
+#экран-05 .история__карточка .history-topic-button .preview-action-label,
+#экран-06 .лента-вк .запись__ссылка .preview-action-label,
+.preview-kiln-page #экран-03 .г-кнопка .preview-action-label,
+.preview-kiln-page #экран-07 .кн-карточка > .кнопка .preview-action-label {
+  color: inherit !important;
+  text-align: center;
+}
+
+#экран-05 .history-topic-button > .preview-button-bricks rect,
+#экран-06 .лента-вк .запись__ссылка > .preview-button-bricks rect,
+.preview-kiln-page #экран-03 .г-кнопка > .preview-button-bricks rect,
+.preview-kiln-page #экран-07 .кн-карточка > .кнопка > .preview-button-bricks rect {
+  stroke-width: 2 !important;
+}
+
+#экран-06 .лента-вк .запись__ссылка > .preview-button-bricks,
+.preview-kiln-page #экран-03 .г-кнопка > .preview-button-bricks,
+.preview-kiln-page #экран-07 .кн-карточка > .кнопка > .preview-button-bricks {
+  display: block !important;
+}
+
+#экран-05 .запись > .кнопка {
+  border-color: transparent !important;
+  animation: events-button-float 3.2s ease-in-out infinite;
+}
+
+#экран-05 .запись > .кнопка > .preview-button-bricks {
+  display: none !important;
+}
+
+@keyframes events-button-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+#экран-04 .этап:nth-child(4) .этап__название {
+  display: block;
+  width: 100%;
+  text-align: center;
+}
+
+/* Keep the route label above the green button decoration and readable. */
+#экран-03 .г-проезд .г-кнопка .preview-action-label {
+  position: relative;
+  z-index: 1;
+  color: inherit !important;
+}
+
+/* Keep one navigation level; compose the cover around its arch and main action. */
+#экран-1 .двери {
+  display: none !important;
+}
+
+@media (min-width: 900px) {
+  #экран-1 > .блок__внутри {
+    align-items: stretch;
+    grid-template-rows: auto;
+  }
+
+  #экран-1 .первый-экран__текст {
+    align-self: stretch;
+    gap: 0;
+    padding: 0 !important;
+  }
+
+  #экран-1 h1 {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: center;
+    gap: clamp(16px, 1.5vw, 24px);
+    width: 100%;
+    margin: 0 !important;
+    font-size: clamp(48px, 6.4vw, 96px);
+    line-height: 1.06;
+    text-align: center;
+    text-wrap: balance;
+  }
+
+  #экран-1 h1 .хвост {
+    display: block;
+    font-size: .66em;
+    line-height: 1.12;
+  }
+
+  #экран-1 .первый-экран__действие {
+    position: relative;
+    width: 100%;
+    margin: 24px 0 0 !important;
+  }
+
+  #экран-1 .первый-экран__действие .кнопка--главная {
+    transform-origin: center bottom;
+  }
+
+  #экран-1 .preview-booking-note {
+    position: absolute;
+    top: calc(100% + 9px);
+    left: 50%;
+    width: 100%;
+    transform: translateX(-50%);
+  }
+}
+
+/* Alternative for screen 2: a balanced appointment board on desktop. */
+/* Restore the approved transparent buttons and masonry; size is 80% of the enlarged menu. */
+.preview-sticky-header .шапка--сайт {
+  gap: 16px;
+}
+
+.preview-sticky-header .шапка__меню {
+  min-width: 0;
+  flex: 0 1 624px;
+  max-width: 624px;
+  gap: 8px;
+}
+
+.preview-sticky-header .шапка__меню a {
+  box-sizing: border-box;
+  min-width: 0;
+  min-height: 48px;
+  padding: 8px 9.6px;
+  font-size: clamp(13.6px, 1.16vw, 16.8px) !important;
+  line-height: 1.25;
+}
+
+.preview-sticky-header .шапка__тел {
+  font-size: clamp(20px, 1.8vw, 27px) !important;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+@media (min-width: 900px) and (max-width: 1099px) {
+  .preview-sticky-header .шапка--сайт {
+    gap: 12px;
+    padding-inline: 20px;
+  }
+  .preview-sticky-header .шапка__меню {
+    gap: 6.4px;
+  }
+  .preview-sticky-header .шапка__меню a {
+    padding-inline: 6.4px;
+  }
+}
+
+@media (max-width: 899px) {
+  .preview-sticky-header .шапка--сайт {
+    gap: 8px 12px;
+  }
+  .preview-sticky-header .шапка__меню {
+    flex: 0 0 80%;
+    width: 80%;
+    max-width: none;
+    margin-inline: auto;
+    gap: 4.8px;
+  }
+  .preview-sticky-header .шапка__меню a {
+    min-height: 41.6px;
+    padding: 6.4px;
+    font-size: clamp(13px, 3.04vw, 13.6px) !important;
+  }
+  .preview-sticky-header .шапка__тел {
+    font-size: clamp(18px, 5vw, 22px) !important;
+  }
+}
+
+@media (min-width: 900px) {
+  #экран-02 .эк2 {
+    grid-template-columns: minmax(0, 1fr) clamp(330px, 31vw, 410px);
+    gap: clamp(24px, 2.4vw, 36px);
+  }
+
+  #экран-02 .лента .арка {
+    height: clamp(280px, 24vw, 360px);
+  }
+
+  #экран-02 .запись {
+    padding: 20px 22px;
+    gap: 14px;
+    margin-top: var(--tour-booking-heading-offset, 0px);
+    height: var(--tour-booking-aligned-height, auto);
+    justify-content: space-between;
+  }
+
+  #экран-02 .запись > h3 {
+    font-size: calc(var(--кегль-лид) * .94);
+    text-align: center;
+    text-wrap: balance;
+  }
+
+  #экран-02 .смена {
+    width: 100%;
+    align-self: center;
+    gap: 8px;
+  }
+
+  #экран-02 .смена__имя {
+    text-align: center;
+    font-size: calc(var(--кегль-текст) * .84);
+    font-weight: 600;
+    line-height: 1.35;
+  }
+
+  #экран-02 .слоты {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 8px;
+    width: min(100%, 320px);
+    margin-inline: auto;
+  }
+
+  #экран-02 .слоты li {
+    grid-column: span 2;
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    height: 48px;
+    padding: 6px 4px;
+    border-radius: var(--радиус-карточки);
+    background: var(--цвет-фон-карточки);
+    font-size: calc(var(--кегль-текст) * .9);
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    line-height: 1;
+    white-space: nowrap;
+  }
+
+  #экран-02 .слоты li .preview-action-label {
+    white-space: nowrap;
+    text-wrap: nowrap;
+  }
+
+  #экран-02 .смена:nth-of-type(2) .слоты li:nth-child(4) {
+    grid-column: 2 / span 2;
+  }
+
+  #экран-02 .смена:nth-of-type(2) .слоты li:nth-child(5) {
+    grid-column: 4 / span 2;
+  }
+
+  #экран-02 .слоты .preview-button-bricks rect {
+    stroke-width: 2;
+  }
+
+  #экран-02 .запись .факт {
+    padding-top: 12px;
+  }
+
+  #экран-02 .запись .факт p,
+  #экран-02 .запись .запись__заметка {
+    font-size: calc(var(--кегль-текст) * .82);
+    line-height: 1.45;
+  }
+
+  #экран-02 .запись .действие-секции {
+    gap: 10px;
+  }
+
+  #экран-02 .запись .действие-секции .кнопка {
+    min-height: 56px !important;
+    height: auto !important;
+    padding: 6px 14px !important;
+    font-size: calc(var(--кегль-текст) * .92) !important;
+    line-height: 1.2 !important;
+  }
+
+  #экран-02 .запись .действие-секции .кнопка > .preview-action-label {
+    font-size: inherit !important;
+    line-height: inherit !important;
+  }
+}
+
+/* Captions belong below the picture, outside its arch and brick outline. */
+#экран-02 .лента .tour-arch-figure {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+  min-height: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  overflow: visible;
+  align-self: stretch;
+}
+
+#экран-02 .tour-arch-figure > .арка {
+  width: 100%;
+}
+
+#экран-02 .tour-arch-figure > .фото__подпись {
+  position: static;
+  inset: auto;
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 0 4px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+#экран-02 .tour-arch-figure > .фото__подпись .плашка {
+  display: block;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  color: var(--цвет-текст);
+  font-size: calc(var(--кегль-текст) * .84);
+  font-weight: 500;
+  line-height: 1.4;
+  white-space: normal;
+  text-wrap: balance;
+}
+
+@media (min-width: 1200px) {
+  #экран-02 .слоты {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    width: 100%;
+  }
+
+  #экран-02 .слоты li {
+    grid-column: auto;
+  }
+
+  #экран-02 .смена:first-of-type .слоты li:first-child {
+    grid-column: 2;
+  }
+
+  #экран-02 .смена:nth-of-type(2) .слоты li:nth-child(4),
+  #экран-02 .смена:nth-of-type(2) .слоты li:nth-child(5) {
+    grid-column: auto;
+  }
+}
+
+/* Preserve existing arch image crops with external captions. */
+#экран-02 .лента .tour-arch-figure:nth-child(1) > .арка img { object-position: 50% 60%; }
+#экран-02 .лента .tour-arch-figure:nth-child(2) > .арка img { object-position: 50% 30%; }
+#экран-02 .лента .tour-arch-figure:nth-child(3) > .арка img { object-position: 50% 40%; }
+#экран-02 .лента .tour-arch-figure:nth-child(4) > .арка img { object-position: 50% 30%; }
+@media(min-width:900px){
+#экран-02 .лента .tour-arch-figure:nth-child(3) > .арка::before,
+ #экран-02 .лента .tour-arch-figure:nth-child(4) > .арка::before {content:"";display:block!important;position:absolute;inset:0;background-position:center;background-size:cover;filter:blur(10px);transform:scale(1.05);opacity:.65}
+#экран-02 .лента .tour-arch-figure:nth-child(3) > .арка::before {background-image:url('img/00-pech.webp')}
+#экран-02 .лента .tour-arch-figure:nth-child(4) > .арка::before {background-image:url('img/master-krug.webp')}
+#экран-02 .лента .tour-arch-figure:nth-child(3) > .арка img {inset:0!important;width:100%!important;height:100%!important;transform:none!important;object-fit:cover!important;object-position:50% 50%!important}
+#экран-02 .лента .tour-arch-figure:nth-child(4) > .арка img {position:absolute!important;inset:12px 0 0!important;width:100%!important;height:calc(100% - 12px)!important;transform:none!important;object-fit:cover!important;object-position:50% 0%!important}
+}
+
+/* One composed panel: three visit formats, then two spacious experiences. */
+#экран-02 .виды.tour-formats {
+  --tour-rule: color-mix(in srgb, var(--цвет-тёплый) 22%, var(--цвет-фон-карточки));
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 0;
+  margin-top: 36px;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--tour-rule);
+  border-radius: 24px;
+  background: var(--цвет-фон-карточки);
+  box-shadow: 0 12px 36px -24px color-mix(in srgb, var(--цвет-тёмный-фон) 35%, transparent);
+}
+
+#экран-02.светлый .вид.tour-format {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  grid-column: span 2 !important;
+  min-width: 0;
+  gap: 0;
+  padding: 28px 30px 26px;
+  border: 0;
+  border-color: var(--tour-rule) !important;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+#экран-02.светлый .tour-format:nth-child(2),
+#экран-02.светлый .tour-format:nth-child(3) {
+  border-left: 1px solid var(--tour-rule);
+}
+
+#экран-02 .tour-format h3 {
+  min-height: 0;
+  margin: 0 0 14px;
+  color: var(--цвет-текст);
+  font-size: clamp(20px, 1.65vw, 24px);
+  font-weight: 650;
+  line-height: 1.3;
+  letter-spacing: -.035em;
+  text-wrap: balance;
+}
+
+#экран-02 .tour-format p,
+#экран-02 .tour-format__list {
+  text-wrap: pretty;
+  text-align: left;
+  font-size: 18px;
+  line-height: 1.55;
+}
+
+#экран-02 .tour-format .tour-format__description {
+  max-width: 30ch;
+  margin: 0 0 16px;
+  color: var(--цвет-текст-мягкий);
+}
+
+#экран-02 .tour-format .tour-format__detail {
+  margin: 0 0 22px;
+  color: var(--цвет-текст);
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: 600;
+}
+
+#экран-02 .tour-format__detail > span {
+  display: block;
+  margin-top: 4px;
+  color: var(--цвет-текст-мягкий);
+  font-size: 15px;
+  font-weight: 400;
+}
+
+#экран-02 .tour-format .tour-format__price {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 10px;
+  min-height: 44px;
+  padding: 0;
+  color: var(--цвет-акцент-тёмный);
+}
+
+#экран-02 .tour-format__price > strong {
+  font-family: var(--шрифт-заголовков);
+  font-size: 34px;
+  line-height: 1.2;
+  font-weight: 650;
+  letter-spacing: -.045em;
+  white-space: nowrap;
+}
+
+#экран-02 .tour-format__price > strong > span {
+  font-size: 24px;
+}
+
+#экран-02 .tour-format__price > small {
+  margin: 0;
+  color: var(--цвет-текст-мягкий);
+  font-size: 15px;
+  line-height: 1.4;
+  font-weight: 400;
+}
+
+#экран-02 .tour-format__price--request {
+  align-items: center !important;
+}
+
+#экран-02 .tour-format__price--request > strong {
+  font-size: 18px;
+  line-height: 1.4;
+  letter-spacing: -.015em;
+  white-space: normal;
+}
+
+#экран-02.светлый .вид.tour-format--experience,
+#экран-02.светлый .вид.tour-format--events {
+  grid-column: span 3 !important;
+  padding-top: 26px;
+  border-top: 1px solid var(--tour-rule);
+  background: color-mix(in srgb, var(--цвет-фон-2) 32%, var(--цвет-фон-карточки));
+}
+
+#экран-02.светлый .вид.tour-format--events {
+  border-left: 1px solid var(--tour-rule);
+}
+
+#экран-02 .tour-format__list {
+  display: grid;
+  gap: 7px;
+  margin: 0 0 22px;
+  padding: 0;
+  list-style: none;
+  color: var(--цвет-текст-мягкий);
+  font-size: 17px;
+}
+
+#экран-02 .tour-format__list > li {
+  position: relative;
+  padding-left: 18px;
+}
+
+#экран-02 .tour-format__list > li::before {
+  content: "";
+  position: absolute;
+  top: .65em;
+  left: 0;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--цвет-тёплый);
+  opacity: .7;
+}
+
+#экран-02 .tour-format .tour-format__note {
+  padding-top: 0;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: -.01em;
+}
+
+@media (min-width: 900px) and (max-width: 1099px) {
+  #экран-02 .tour-arch-figure > .фото__подпись { padding-inline: 0; }
+  #экран-02 .tour-arch-figure > .фото__подпись .плашка { font-size: 14px; }
+  #экран-02.светлый .вид.tour-format { padding-inline: 22px; }
+  #экран-02 .tour-format h3 { font-size: 19px; }
+  #экран-02 .tour-format .tour-format__description { font-size: 17px; }
+  #экран-02 .tour-format__price { flex-direction: column; }
+}
+
+@media (max-width: 899px) {
+  #экран-02 .виды.tour-formats {
+    grid-template-columns: minmax(0, 1fr);
+    margin-top: 28px;
+    border-radius: 20px;
+  }
+  #экран-02.светлый .вид.tour-format {
+    grid-column: 1 !important;
+    padding: 24px;
+    border: 0;
+  }
+  #экран-02.светлый .tour-format + .tour-format {
+    border-top: 1px solid var(--tour-rule);
+  }
+  #экран-02 .tour-format h3 { font-size: 22px; margin-bottom: 12px; }
+  #экран-02 .tour-format .tour-format__description { margin-bottom: 12px; }
+  #экран-02 .tour-format .tour-format__detail { margin-bottom: 16px; }
+  #экран-02 .tour-format__list { font-size: 17px; gap: 8px; margin-bottom: 18px; }
+}
+
+/* Keep masonry on photographs and controls; the format panel has quiet dividers. */
+#экран-02 .tour-format > .preview-card-bricks { display: none !important; }
+
+/* Events action: the cover light and motion, with existing dimensions. */
+#экран-05 .запись > .кнопка { background: var(--цвет-кнопки, var(--цвет-акцент)); color: var(--цвет-на-кнопке, var(--цвет-на-акценте)); position: relative; overflow: hidden; isolation: isolate;
+
+  --заливка: var(--цвет-кнопки, var(--цвет-акцент)); --свет-кнопки: var(--цвет-на-кнопке, var(--цвет-на-акценте));
+  --объём: inset 0 1px 0 color-mix(in srgb, var(--свет-кнопки) 30%, transparent), 0 4px 0 color-mix(in srgb, var(--заливка) 55%, var(--цвет-тёмный-фон)), 0 .75em 1.5em -.5em color-mix(in srgb, var(--заливка) 70%, transparent);
+  box-shadow: var(--объём); animation: зов-кнопки 2.6s ease-in-out infinite;}
+#экран-05 .запись > .кнопка::before, #экран-05 .запись > .кнопка::after { content: ""; position: absolute; z-index: -1; inset: 0; pointer-events: none; }
+#экран-05 .запись > .кнопка::before { background: linear-gradient(180deg, color-mix(in srgb, var(--свет-кнопки) 10%, transparent), transparent 50%, color-mix(in srgb, var(--цвет-тёмный-фон) 22%, transparent)); }
+#экран-05 .запись > .кнопка::after { width: 45%; animation: блик-кнопки 3s ease-in-out infinite; transform: translateX(-160%) skewX(-18deg);
+  background: linear-gradient(100deg, transparent, color-mix(in srgb, var(--свет-кнопки) 40%, transparent), transparent); }
+#экран-05 .запись > .кнопка {;}
+#экран-05 .запись > .кнопка {;}
+#экран-05 .запись > .кнопка .preview-action-label {position:relative;z-index:1;color:inherit!important}
+
+/* Community action uses the same cover light and motion. */
+
+#экран-06 .сообщество > .кнопка { background: var(--цвет-кнопки, var(--цвет-акцент)); color: var(--цвет-на-кнопке, var(--цвет-на-акценте)); position: relative; overflow: hidden; isolation: isolate;
+
+  --заливка: var(--цвет-кнопки, var(--цвет-акцент)); --свет-кнопки: var(--цвет-на-кнопке, var(--цвет-на-акценте));
+  --объём: inset 0 1px 0 color-mix(in srgb, var(--свет-кнопки) 30%, transparent), 0 4px 0 color-mix(in srgb, var(--заливка) 55%, var(--цвет-тёмный-фон)), 0 .75em 1.5em -.5em color-mix(in srgb, var(--заливка) 70%, transparent);
+  box-shadow: var(--объём); animation: зов-кнопки 2.6s ease-in-out infinite;}
+#экран-06 .сообщество > .кнопка::before, #экран-06 .сообщество > .кнопка::after { content: ""; position: absolute; z-index: -1; inset: 0; pointer-events: none; }
+#экран-06 .сообщество > .кнопка::before { background: linear-gradient(180deg, color-mix(in srgb, var(--свет-кнопки) 10%, transparent), transparent 50%, color-mix(in srgb, var(--цвет-тёмный-фон) 22%, transparent)); }
+#экран-06 .сообщество > .кнопка::after { width: 45%; animation: блик-кнопки 3s ease-in-out infinite; transform: translateX(-160%) skewX(-18deg);
+  background: linear-gradient(100deg, transparent, color-mix(in srgb, var(--свет-кнопки) 40%, transparent), transparent); }
+#экран-06 .сообщество > .кнопка {;}
+#экран-06 .сообщество > .кнопка {;}
+#экран-06 .сообщество > .кнопка .preview-action-label {position:relative;z-index:1;color:inherit!important}
+
+#экран-06 .сообщество > .кнопка > .preview-button-bricks {display:none!important}
+
+/* Phone layout only: the approved desktop rules above remain unchanged. */
+@media (max-width: 899px) {
+  .preview-sticky-header .шапка__меню a,
+  .preview-sticky-header .шапка__тел {
+    min-height: 44px;
+  }
+
+  body > section > .блок__внутри {
+    box-sizing: border-box;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  #экран-02 :is(.эк2, .эк2__лево, .секция__шапка, .лента),
+  #экран-04 .мастера__шапка,
+  #экран-05 .секция__шапка {
+    min-width: 0 !important;
+    max-width: 100%;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  body > section :is(h2, .секция__лид, .мастера__шапка .лид) {
+    box-sizing: border-box;
+    width: auto !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    overflow-wrap: break-word;
+    white-space: normal !important;
+  }
+
+  body > section h2 span { white-space: normal !important; }
+
+  #экран-06 .шапка6 h2 :is(.mobile-news-title-first, .mobile-news-title-second) {
+    display: block;
+    white-space: nowrap !important;
+  }
+
+  #экран-06 .шапка6 h2 .news-heading-original-break { display: none; }
+
+  body > section h2 {
+    font-size: clamp(28px, 7.4vw, 34px) !important;
+    line-height: 1.16 !important;
+    text-wrap: balance;
+  }
+
+  body > section :is(.секция__лид, .мастера__шапка .лид) {
+    font-size: 17px;
+    line-height: 1.5;
+  }
+
+  body > section .кикер {
+    box-sizing: border-box;
+    min-width: 0;
+    max-width: 100%;
+    white-space: normal;
+    line-height: 1.35;
+    text-align: center;
+  }
+
+  #экран-1 .preview-booking-note {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  #экран-02 .лента {
+    width: 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 12px;
+  }
+
+  #экран-02 .tour-arch-figure {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    gap: 10px;
+  }
+
+  #экран-02 .лента .арка {
+    height: clamp(170px, 52vw, 230px);
+    min-width: 0;
+  }
+
+  #экран-02 .tour-arch-figure > .фото__подпись .плашка {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  #экран-02 .лента .tour-arch-figure:nth-child(3) > .арка img {
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center !important;
+    transform: none !important;
+  }
+
+  #экран-02 .запись {
+    box-sizing: border-box;
+    min-width: 0;
+    padding: 20px 18px;
+    gap: 16px;
+  }
+
+  #экран-02 .слоты {
+    display: grid;
+    width: 100%;
+    min-width: 0;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  #экран-02 .слоты li {
+    box-sizing: border-box;
+    grid-column: span 2;
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    padding: 6px 4px;
+    font-size: 16px;
+    white-space: nowrap;
+  }
+
+  #экран-02 .смена:nth-of-type(2) .слоты li:nth-child(4) { grid-column: 2 / span 2; }
+  #экран-02 .смена:nth-of-type(2) .слоты li:nth-child(5) { grid-column: 4 / span 2; }
+
+  #экран-04 .этапы {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 12px;
+  }
+
+  #экран-04 .этап {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 0;
+    padding: 0;
+    gap: 12px;
+  }
+
+  #экран-04 .этап > figure {
+    width: 100%;
+    height: clamp(160px, 48vw, 210px);
+    margin: 0;
+  }
+
+  #экран-04 .этап__текст {
+    width: 100%;
+    min-width: 0;
+    text-align: center;
+  }
+
+  #экран-04 .этап__название {
+    display: block;
+    min-height: 42px;
+    font-size: 16px;
+    line-height: 1.3;
+    text-align: center;
+  }
+
+  #экран-04 .этап:last-child {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc((100% - 12px) / 2);
+  }
+
+  #экран-05 .история {
+    gap: 28px;
+  }
+
+  #экран-05 .история__карточка {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  #экран-05 .история__карточка .арка {
+    height: clamp(260px, 78vw, 340px);
+  }
+
+  #экран-05 .история__карточка h4 { margin-top: 0; }
+
+  #экран-05 .история__карточка .history-topic-button,
+  #экран-06 .лента-вк .запись__ссылка,
+  .preview-kiln-page #экран-03 .г-кнопка,
+  .preview-kiln-page #экран-07 .кн-карточка > .кнопка {
+    height: 48px;
+    min-height: 48px;
+    padding: 8px 12px;
+    font-size: 16px;
+    line-height: 1.25;
+  }
+
+  .preview-kiln-page #экран-07 .кн-карточка > .кнопка {
+    height: 56px;
+    min-height: 56px;
+    padding-block: 6px;
+  }
+
+  #экран-05 .история__карточка .history-topic-button .preview-action-label,
+  #экран-06 .лента-вк .запись__ссылка .preview-action-label,
+  .preview-kiln-page #экран-03 .г-кнопка .preview-action-label,
+  .preview-kiln-page #экран-07 .кн-карточка > .кнопка .preview-action-label {
+    height: auto !important;
+    min-height: 0 !important;
+    font-size: inherit !important;
+    line-height: inherit !important;
+  }
+
+  #экран-05 .history-topic-button > .preview-button-bricks rect,
+  #экран-06 .лента-вк .запись__ссылка > .preview-button-bricks rect,
+  .preview-kiln-page #экран-03 .г-кнопка > .preview-button-bricks rect,
+  .preview-kiln-page #экран-07 .кн-карточка > .кнопка > .preview-button-bricks rect {
+    stroke-width: 1.4 !important;
+    stroke-opacity: .78;
+  }
+
+  #экран-1 .первый-экран__действие .кнопка--главная,
+  #экран-02 .запись .кнопка--главная,
+  #экран-04 .мастера__кнопка .кнопка,
+  #экран-05 .запись > .кнопка,
+  #экран-06 .сообщество > .кнопка,
+  #экран-07 .кн-финал .кнопка--главная {
+    box-sizing: border-box;
+    height: 56px !important;
+    min-height: 56px !important;
+    padding: 6px 14px !important;
+    font-size: 17px !important;
+    line-height: 1.25 !important;
+    box-shadow: 0 3px 0 color-mix(in srgb, var(--цвет-акцент) 70%, var(--цвет-тёмный-фон)), 0 5px 12px -6px color-mix(in srgb, var(--цвет-акцент) 35%, transparent) !important;
+    animation: mobile-action-breathe 3.6s ease-in-out infinite !important;
+  }
+
+  #экран-1 .первый-экран__действие .кнопка--главная .preview-action-label,
+  #экран-02 .запись .кнопка--главная .preview-action-label,
+  #экран-04 .мастера__кнопка .кнопка .preview-action-label,
+  #экран-05 .запись > .кнопка .preview-action-label,
+  #экран-06 .сообщество > .кнопка .preview-action-label,
+  #экран-07 .кн-финал .кнопка--главная .preview-action-label {
+    height: auto !important;
+    min-height: 0 !important;
+    font-size: inherit !important;
+    line-height: inherit !important;
+  }
+
+  @keyframes mobile-action-breathe {
+    0%, 100% { transform: translateY(0); filter: brightness(1); }
+    50% { transform: translateY(-2px); filter: brightness(1.04); }
+  }
+
+  #экран-06 .лента-вк .запись {
+    min-width: 0;
+    gap: 12px;
+    align-items: center;
+  }
+
+  #экран-06 .запись__текст {
+    flex: 1;
+    min-width: 0;
+  }
+
+  #экран-06 .запись__текст :is(h4, p) {
+    overflow-wrap: break-word;
+  }
+
+  #экран-06 .запись__текст p {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  #экран-07 :is(.кн-тело, .кн-карточки, .кн-карточка) {
+    min-width: 0;
+  }
+
+  #экран-07 .кн-карта {
+    box-sizing: border-box;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    height: clamp(280px, 75vw, 380px) !important;
+    margin: 0;
+    justify-self: stretch;
+  }
+
+  #экран-07 .кн-карта > :is(.я-карта, img, svg) {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    height: 100% !important;
+  }
+
+  #экран-07 .кн-карта > img {
+    object-fit: contain !important;
+    object-position: center;
+    transform: none !important;
+  }
+
+  #экран-07 .кн-карточка {
+    padding: 20px;
+    gap: 12px;
+  }
+
+  #экран-07 .кн-главное {
+    font-size: clamp(22px, 6vw, 26px);
+    overflow-wrap: anywhere;
+  }
+
+  #экран-07 .кн-часы a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+}
+
+@media (max-width: 349px) {
+  #экран-05 .история__карточка .history-topic-button {
+    height: 56px;
+    min-height: 56px;
+    padding-block: 6px;
+  }
+}
+
+@media (max-width: 899px) and (min-height: 501px) {
+  #экран-1 > .блок__внутри {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto auto;
+    gap: 12px;
+    padding-top: 12px !important;
+  }
+
+  #экран-1 .первый-экран__текст { display: contents; }
+
+  #экран-1 h1 {
+    grid-column: 1;
+    grid-row: 1;
+    width: 100%;
+    max-width: 100%;
+    margin: 0 !important;
+    font-size: clamp(28px, 7.3vw, 34px);
+    line-height: 1.12;
+    text-align: center;
+    text-wrap: balance;
+  }
+
+  #экран-1 h1 .hero-origin { display: block; }
+  #экран-1 h1 .хвост {
+    display: block;
+    margin-top: .25em;
+    font-size: .8em;
+  }
+
+  #экран-1 .первый-экран__картинка.картинка--арка {
+    grid-column: 1;
+    grid-row: 2;
+    justify-self: center;
+    height: clamp(168px, calc(100svh - var(--preview-header-height, 170px) - 255px), 340px) !important;
+    min-height: 168px !important;
+    max-height: 340px !important;
+    width: auto !important;
+    max-width: 100%;
+    margin: 0 !important;
+  }
+
+  #экран-1 .первый-экран__действие {
+    grid-column: 1;
+    grid-row: 3;
+    width: 100%;
+    min-width: 0;
+    margin: 0 !important;
+    gap: 8px;
+  }
+}
+
+/* Width reductions are measured from each control's original phone width. */
+@media (max-width: 899px) {
+  body.preview-kiln-page[data-mobile-button-widths] > :is(#экран-1, #экран-02, #экран-03, #экран-04, #экран-05, #экран-06, #экран-07) :is(.mobile-width-green, .mobile-width-beige, .mobile-width-brown) {
+    box-sizing: border-box;
+    width: calc(var(--mobile-button-original-width) * var(--mobile-button-width-factor)) !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    height: var(--mobile-button-group-height, auto) !important;
+    max-height: none !important;
+    margin-inline: auto !important;
+    justify-self: center;
+    align-self: center;
+    flex-shrink: 0;
+    white-space: normal !important;
+    overflow-wrap: anywhere;
+  }
+
+  body.preview-kiln-page[data-mobile-button-widths] > :is(#экран-1, #экран-02, #экран-03, #экран-04, #экран-05, #экран-06, #экран-07) :is(.mobile-width-green, .mobile-width-beige) .preview-action-label {
+    width: 100%;
+    max-width: 100%;
+    height: auto !important;
+    white-space: normal !important;
+    overflow-wrap: anywhere;
+  }
+
+  body.preview-kiln-page[data-mobile-button-widths] #экран-07 .preview-shop-link :is(span, .preview-action-label, .preview-action-label *) {
+    min-width: 0 !important;
+    max-width: 100% !important;
+    white-space: normal !important;
+    overflow-wrap: anywhere !important;
+  }
+}
+
+/* Compact phone controls and information panels; desktop stays unchanged. */
+@media (max-width:899px) {
+  body.preview-kiln-page[data-mobile-button-widths] > :is(#экран-1,#экран-02,#экран-04,#экран-05,#экран-06,#экран-07) .mobile-width-green {
+    height:39.2px!important;min-height:39.2px!important;
+    padding:2px 8px!important;font-size:14px!important;line-height:1.15!important;
+  }
+  body.preview-kiln-page[data-mobile-button-widths] .mobile-width-green .preview-action-label {
+    font-size:inherit!important;line-height:inherit!important;
+  }
+  body.preview-kiln-page :is(#экран-02,#экран-03,#экран-04,#экран-05) .кикер {
+    box-sizing:border-box;width:max-content!important;max-width:100%!important;min-width:0!important;
+    height:auto!important;min-height:0!important;margin-inline:0!important;
+    justify-self:start;align-self:flex-start;white-space:nowrap!important;
+    padding:5px 10px!important;font-size:clamp(11px,3.25vw,14px)!important;
+    line-height:1.25!important;letter-spacing:0!important;
+  }
+  body.preview-kiln-page #экран-02 .запись {
+    padding:18px 13px!important;gap:14px!important;font-size:16px;line-height:1.4;
+    min-height:0!important;height:auto!important;
+  }
+  body.preview-kiln-page #экран-02 .запись h3 {font-size:18px!important;line-height:1.25!important;}
+  body.preview-kiln-page #экран-02 .смена {gap:6px!important;}
+  body.preview-kiln-page #экран-02 .смена__имя {font-size:13px!important;line-height:18px!important;}
+  body.preview-kiln-page #экран-02 .слоты {gap:6px!important;}
+  body.preview-kiln-page #экран-02 .слоты li {
+    min-height:36px!important;height:36px!important;padding:6px!important;
+    font-size:14px!important;line-height:20px!important;
+  }
+  body.preview-kiln-page #экран-02 .запись .факт {
+    padding-top:12px!important;gap:4px!important;font-size:16px!important;line-height:1.4!important;
+  }
+  body.preview-kiln-page #экран-02 .запись .факт p {font-size:inherit!important;line-height:inherit!important;}
+  body.preview-kiln-page #экран-02 .запись .действие-секции {gap:8px!important;}
+  body.preview-kiln-page #экран-02 .запись__заметка {
+    font-size:11.4px!important;line-height:1.4!important;margin:0!important;
+  }
+  body.preview-kiln-page #экран-02 .tour-formats {gap:10px!important;}
+  body.preview-kiln-page #экран-02 .tour-format {
+    padding:10px 14px!important;min-height:0!important;height:auto!important;gap:0!important;
+  }
+  body.preview-kiln-page #экран-02 .tour-format h3 {
+    font-size:17px!important;line-height:20px!important;margin:0 0 5px!important;
+  }
+  body.preview-kiln-page #экран-02 .tour-format__description {
+    font-size:14px!important;line-height:18px!important;margin:0 0 4px!important;
+  }
+  body.preview-kiln-page #экран-02 .tour-format__detail {
+    font-size:12px!important;line-height:16px!important;margin:0 0 5px!important;
+  }
+  body.preview-kiln-page #экран-02 .tour-format__price {
+    font-size:14px!important;line-height:18px!important;padding-top:6px!important;margin:0!important;gap:3px 8px!important;
+  }
+  body.preview-kiln-page #экран-02 .tour-format__price strong {font-size:22px!important;line-height:26px!important;}
+  body.preview-kiln-page #экран-02 .tour-format__price--request strong {font-size:14px!important;line-height:18px!important;}
+  body.preview-kiln-page #экран-02 .tour-format__price small {font-size:11px!important;line-height:14px!important;}
+  body.preview-kiln-page #экран-02 .tour-format__list {
+    font-size:13px!important;line-height:17px!important;margin:0 0 6px!important;gap:2px!important;
+  }
+  body.preview-kiln-page #экран-02 .tour-format__list li {font-size:inherit!important;line-height:inherit!important;}
+  body.preview-kiln-page #экран-02 .tour-format__note {
+    font-size:12px!important;line-height:16px!important;padding-top:6px!important;margin:0!important;
+  }
+  body.preview-kiln-page #экран-03 .г-текст {gap:10px!important;}
+  body.preview-kiln-page #экран-03 .г-текст h3 {font-size:14px!important;line-height:1.3!important;}
+  body.preview-kiln-page #экран-03 .г-строки {font-size:13.3px!important;line-height:1.4!important;gap:10px!important;}
+  body.preview-kiln-page #экран-03 .г-строки li,
+  body.preview-kiln-page #экран-03 .г-строки li * {font-size:inherit!important;line-height:inherit!important;}
+  body.preview-kiln-page #экран-03 .г-проезд > span {
+    font-size:12px!important;line-height:1.4!important;white-space:normal!important;overflow-wrap:normal;
+  }
+  body.preview-kiln-page[data-mobile-button-widths] #экран-03 .г-кнопка {
+    width:50%!important;min-width:0!important;max-width:50%!important;
+    height:42px!important;min-height:42px!important;max-height:42px!important;
+    padding:3px 8px!important;font-size:12px!important;line-height:16px!important;
+    margin-inline:auto!important;align-self:center;justify-self:center;
+  }
+  body.preview-kiln-page[data-mobile-button-widths] #экран-03 .г-кнопка .preview-action-label {
+    font-size:inherit!important;line-height:inherit!important;white-space:normal!important;overflow-wrap:normal!important;
+  }
+}
+
+@media (max-width:899px) {
+  body.preview-kiln-page #экран-02 .tour-format:not(.tour-format--experience):not(.tour-format--events) {padding:8px 12px!important;}
+  body.preview-kiln-page #экран-02 .tour-format:not(.tour-format--experience):not(.tour-format--events) h3 {margin-bottom:3px!important;}
+  body.preview-kiln-page #экран-02 .tour-format__description {font-size:13.5px!important;line-height:17.5px!important;}
+  body.preview-kiln-page #экран-02 .tour-format__detail {margin-bottom:2px!important;}
+  body.preview-kiln-page #экран-02 .tour-format__detail * {font-size:inherit!important;line-height:inherit!important;}
+  body.preview-kiln-page #экран-02 .tour-format__price {padding-top:4px!important;}
+  body.preview-kiln-page #экран-03 .г-проезд > span {display:flex!important;flex-wrap:wrap;column-gap:4px;row-gap:0;}
+  body.preview-kiln-page #экран-03 .mobile-coordinate-label,
+  body.preview-kiln-page #экран-03 .mobile-coordinate-value {white-space:nowrap!important;}
+}
+
+/* Phone: small shop cards and a complete event poster within one viewport. */
+@media (max-width:899px) {
+ body.preview-kiln-page #экран-03 .г-проезд {padding:6px!important;gap:4px!important;min-height:0!important;height:auto!important;}
+ body.preview-kiln-page #экран-03 .г-проезд > strong {font-size:13px!important;line-height:16px!important;}
+ body.preview-kiln-page #экран-03 .г-проезд > span {font-size:12px!important;line-height:16px!important;}
+ body.preview-kiln-page #экран-03 .г-проезд > span > span {font-size:inherit!important;line-height:inherit!important;}
+ body.preview-kiln-page #экран-03 .г-точка {padding:9px!important;gap:6px!important;min-height:0!important;height:auto!important;}
+ body.preview-kiln-page #экран-03 .г-точка h3 {font-size:15px!important;line-height:18px!important;}
+ body.preview-kiln-page #экран-03 .г-точка p {font-size:13px!important;line-height:17px!important;margin:0!important;}
+ body.preview-kiln-page #экран-05 {padding-top:16px!important;}
+ body.preview-kiln-page #экран-05 .секция__шапка {gap:6px!important;margin-bottom:10px!important;}
+ body.preview-kiln-page #экран-05 .секция__шапка h2 {font-size:26px!important;line-height:1.12!important;}
+ body.preview-kiln-page #экран-05 .секция__лид {font-size:12px!important;line-height:16px!important;}
+ body.preview-kiln-page #экран-05 .подзаголовок-блока:first-of-type {font-size:18px!important;line-height:22px!important;margin-bottom:8px!important;}
+ body.preview-kiln-page #экран-05 .афиша {gap:8px!important;margin-bottom:10px!important;}
+ body.preview-kiln-page #экран-05 .главная-встреча {padding:10px 12px!important;gap:3px!important;min-height:0!important;height:auto!important;}
+ body.preview-kiln-page #экран-05 .главная-встреча__метка {font-size:11px!important;line-height:14px!important;min-height:0!important;gap:5px!important;}
+ body.preview-kiln-page #экран-05 .главная-встреча__метка::before {width:6px!important;height:6px!important;}
+ body.preview-kiln-page #экран-05 .главная-встреча h3 {font-size:16px!important;line-height:19px!important;}
+ body.preview-kiln-page #экран-05 .главная-встреча__когда {font-size:13px!important;line-height:16px!important;}
+ body.preview-kiln-page #экран-05 .главная-встреча__пояснение {font-size:9.5px!important;line-height:13.3px!important;}
+ body.preview-kiln-page #экран-05 .афиша__события {grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:6px!important;}
+ body.preview-kiln-page #экран-05 .событие {display:grid!important;grid-template-columns:20px minmax(0,1fr)!important;grid-template-rows:auto auto!important;padding:8px!important;gap:3px 6px!important;min-width:0!important;min-height:0!important;height:auto!important;align-content:start;}
+ body.preview-kiln-page #экран-05 .событие::before {grid-column:1!important;grid-row:1 / 3!important;width:20px!important;height:20px!important;font-size:16px!important;}
+ body.preview-kiln-page #экран-05 .событие h3 {grid-column:2!important;font-size:13px!important;line-height:16px!important;margin:0!important;}
+ body.preview-kiln-page #экран-05 .событие p {grid-column:2!important;font-size:12px!important;line-height:15px!important;margin:0!important;}
+ body.preview-kiln-page #экран-05 .запись {margin-bottom:18px!important;}
+}
+
+@media (max-width:899px) {
+ body.preview-kiln-page #экран-03 .г-точка {display:grid!important;grid-template-columns:20px minmax(0,1fr)!important;grid-template-rows:none!important;grid-auto-rows:auto!important;align-content:start!important;gap:4px 6px!important;}
+ body.preview-kiln-page #экран-03 .г-точка::before {grid-column:1!important;grid-row:1!important;width:20px!important;height:20px!important;min-height:0!important;font-size:18px!important;line-height:20px!important;margin:0!important;}
+ body.preview-kiln-page #экран-03 .г-точка h3 {grid-column:2!important;grid-row:1!important;min-height:0!important;align-self:center!important;}
+ body.preview-kiln-page #экран-03 .г-точка p,
+ body.preview-kiln-page #экран-03 .г-точка > .г-кнопка {grid-column:1 / -1!important;grid-row:auto!important;min-height:0;}
+}
+
+/* The compact menu control belongs only to the mobile navigation. */
+@media (min-width:900px) {
+  body.preview-kiln-page .preview-sticky-header .mobile-menu-toggle {
+    display:none!important;
+  }
+}
+
+/* Mobile composition. Desktop styles and the saved desktop version stay intact. */
+.mobile-menu-toggle { display:none; }
+@media (max-width:899px) {
+  body.preview-kiln-page .preview-sticky-header { height:64px!important; }
+  body.preview-kiln-page .preview-sticky-header .шапка {
+    box-sizing:border-box;height:64px!important;min-height:64px!important;
+    display:flex!important;flex-wrap:nowrap!important;align-items:center;
+    padding:8px 14px!important;gap:10px!important;
+  }
+  body.preview-kiln-page .шапка__лого { width:48px!important;height:44px!important;flex:0 0 48px; }
+  body.preview-kiln-page .шапка__эмблема { width:48px!important;height:40px!important;object-fit:contain; }
+  body.preview-kiln-page .mobile-menu-toggle {
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    margin-left:auto;min-height:44px;padding:8px 14px;border:1px solid #9b7857;
+    border-radius:8px;background:#f4ebdb;color:#493525;font:600 15px/20px inherit;
+    font-family:inherit;font-size:15px;line-height:20px;cursor:pointer;
+  }
+  body.preview-kiln-page .шапка__тел {
+    display:flex!important;align-items:center;justify-content:center;
+    flex:0 0 44px;width:44px!important;height:44px!important;min-height:44px!important;
+    margin:0!important;font-size:0!important;line-height:1!important;
+  }
+  body.preview-kiln-page .шапка__тел::before { content:'☎';font-size:25px;line-height:1; }
+  body.preview-kiln-page .preview-sticky-header .шапка__меню {
+    display:none!important;position:absolute!important;top:100%;left:12px;right:12px;
+    width:auto!important;max-width:none!important;height:auto!important;
+    padding:10px!important;gap:8px!important;grid-template-columns:repeat(2,minmax(0,1fr));
+    background:#f4ebdb;border:1px solid #b69b7b;border-radius:10px;
+    box-shadow:0 8px 20px #35271924;z-index:20;
+  }
+  body.preview-kiln-page .preview-sticky-header.mobile-menu-open .шапка__меню { display:grid!important; }
+  body.preview-kiln-page .шапка__меню > a { min-height:44px!important;font-size:14px!important;line-height:18px!important; }
+  body.preview-kiln-page > section { scroll-margin-top:76px; }
+
+  body.preview-kiln-page :is(#экран-02,#экран-03,#экран-04,#экран-05,#экран-06,#экран-07) .кикер {
+    box-sizing:border-box;display:inline-flex!important;width:max-content!important;
+    min-width:0!important;max-width:100%!important;height:auto!important;min-height:26px!important;
+    margin-inline:0!important;padding:5px 10px!important;align-self:flex-start;justify-self:start;
+    font-size:13px!important;line-height:16px!important;letter-spacing:0!important;
+    white-space:nowrap!important;overflow-wrap:normal!important;gap:6px!important;
+  }
+  body.preview-kiln-page :is(
+    #экран-1 .кнопка--главная,
+    #экран-02 .запись .кнопка--главная,
+    #экран-04 .мастера__кнопка .кнопка,
+    #экран-05 .запись > .кнопка,
+    #экран-06 .сообщество > .кнопка,
+    #экран-07 .кн-финал .кнопка--главная
+  ) {
+    box-sizing:border-box;width:min(100%,300px)!important;max-width:100%!important;
+    min-width:0!important;min-height:48px!important;height:48px!important;max-height:none!important;
+    margin-inline:auto!important;padding:5px 12px!important;
+    font-size:15px!important;line-height:18px!important;white-space:normal!important;
+    justify-self:center;align-self:center;
+  }
+  body.preview-kiln-page :is(
+    #экран-03 .г-кнопка,
+    #экран-05 .история__карточка .history-topic-button,
+    #экран-06 .лента-вк .запись__ссылка,
+    #экран-07 .кн-карточка > .кнопка
+  ) {
+    box-sizing:border-box;width:min(100%,260px)!important;max-width:100%!important;min-width:0!important;
+    min-height:48px!important;height:48px!important;max-height:none!important;
+    padding:5px 10px!important;font-size:14px!important;line-height:18px!important;
+    margin-inline:auto!important;white-space:normal!important;overflow-wrap:normal!important;
+    align-self:center;justify-self:center;
+  }
+  body.preview-kiln-page :is(#экран-1,#экран-02,#экран-03,#экран-04,#экран-05,#экран-06,#экран-07)
+  :is(.кнопка,.запись__ссылка) .preview-action-label {
+    display:block;min-width:0!important;max-width:100%!important;width:100%!important;
+    height:auto!important;font-size:inherit!important;line-height:inherit!important;
+    white-space:normal!important;overflow-wrap:normal!important;
+  }
+  body.preview-kiln-page #экран-07 .preview-shop-link { flex-direction:column!important;gap:0!important; }
+  body.preview-kiln-page #экран-07 .preview-shop-link > span {
+    min-width:0!important;max-width:100%!important;font-size:inherit!important;line-height:inherit!important;
+    white-space:normal!important;overflow-wrap:normal!important;
+  }
+  body.preview-kiln-page #экран-02 .запись__заметка { font-size:13px!important;line-height:18px!important; }
+  body.preview-kiln-page #экран-05 .главная-встреча__метка { font-size:13px!important;line-height:16px!important; }
+  body.preview-kiln-page #экран-05 .главная-встреча__когда { font-size:14px!important;line-height:18px!important; }
+  body.preview-kiln-page #экран-05 .главная-встреча__пояснение { font-size:13px!important;line-height:17px!important; }
+  body.preview-kiln-page #экран-05 .событие p { font-size:13px!important;line-height:16px!important; }
+  body.preview-kiln-page #экран-05 .история { gap:22px!important; }
+  body.preview-kiln-page #экран-05 .история__карточка > .фото { height:240px!important;min-height:0!important; }
+  body.preview-kiln-page #экран-03 :is(.г-завод,.г-арка,.г-арка__окно) {
+    box-sizing:border-box;min-width:0!important;width:100%!important;max-width:100%!important;
+  }
+  body.preview-kiln-page :is(#экран-02 .tour-format,#экран-03 .г-точка,#экран-03 .г-проезд,#экран-07 .кн-карточка) > svg { display:none!important; }
+
+  body.preview-kiln-page #экран-06 .шапка6 { gap:10px!important;margin-bottom:20px!important; }
+  body.preview-kiln-page #экран-06 .шапка6 .лид { font-size:15px!important;line-height:22px!important; }
+  body.preview-kiln-page #экран-06 .лента-вк { gap:18px!important; }
+  body.preview-kiln-page #экран-06 .лента-вк .запись {
+    display:grid!important;grid-template-columns:92px minmax(0,1fr)!important;
+    align-items:start;gap:12px!important;min-height:0!important;
+  }
+  body.preview-kiln-page #экран-06 .лента-вк .запись > .фото { width:92px!important;height:126px!important;min-height:0!important; }
+  body.preview-kiln-page #экран-06 .запись__текст { min-width:0!important;gap:8px!important; }
+  body.preview-kiln-page #экран-06 .запись__текст h4 { font-size:17px!important;line-height:21px!important; }
+  body.preview-kiln-page #экран-06 .запись__текст p { font-size:14px!important;line-height:20px!important; }
+  body.preview-kiln-page #экран-06 .лента-вк .запись__ссылка { width:100%!important; }
+  body.preview-kiln-page #экран-06 .вопросы { gap:8px!important; }
+  body.preview-kiln-page #экран-06 .вопрос { padding:0!important;min-height:0!important; }
+  body.preview-kiln-page #экран-06 .вопрос summary { min-height:44px!important;padding:12px 14px!important;font-size:15px!important;line-height:20px!important; }
+  body.preview-kiln-page #экран-06 .вопрос > :not(summary) { font-size:14px!important;line-height:21px!important; }
+
+  body.preview-kiln-page #экран-07 .кн-шапка { gap:10px!important;margin-bottom:20px!important; }
+  body.preview-kiln-page #экран-07 .кн-лид { font-size:15px!important;line-height:22px!important; }
+  body.preview-kiln-page #экран-07 .кн-карточки { gap:12px!important; }
+  body.preview-kiln-page #экран-07 .кн-карточка {
+    display:grid!important;grid-template-columns:24px minmax(0,1fr)!important;grid-auto-rows:auto!important;
+    align-content:start;gap:8px!important;padding:14px!important;min-height:0!important;height:auto!important;
+  }
+  body.preview-kiln-page #экран-07 .кн-карточка::before { grid-column:1!important;grid-row:1!important;width:24px!important;height:24px!important;font-size:20px!important;line-height:24px!important; }
+  body.preview-kiln-page #экран-07 .кн-что { grid-column:2!important;grid-row:1!important;font-size:13px!important;line-height:18px!important;align-self:center; }
+  body.preview-kiln-page #экран-07 .кн-карточка > :is(h3,p,a) { grid-column:1 / -1!important; }
+  body.preview-kiln-page #экран-07 .кн-главное { font-size:18px!important;line-height:22px!important; }
+  body.preview-kiln-page #экран-07 .кн-карточка p { font-size:14px!important;line-height:20px!important;margin:0!important; }
+  body.preview-kiln-page #экран-07 .кн-финал { padding:22px 0 8px!important;gap:16px!important; }
+  body.preview-kiln-page #экран-07 .кн-финал p { font-size:15px!important;line-height:22px!important; }
+  body.preview-kiln-page #экран-07 .кн-подвал { gap:10px!important;padding-top:16px!important;font-size:13px!important;line-height:18px!important; }
+
+  body.preview-kiln-page #экран-02 .tour-format .tour-format__detail,
+  body.preview-kiln-page #экран-02 .tour-format .tour-format__detail > span,
+  body.preview-kiln-page #экран-02 .tour-format .tour-format__note,
+  body.preview-kiln-page #экран-05 .секция__лид {
+    font-size:13px!important;
+  }
+}
+
+/* Accepted review: tighten repeated spacing without changing text or media. */
+@media (max-width:899px) {
+  body.preview-kiln-page #экран-02 { padding-block:28px!important; }
+  body.preview-kiln-page #экран-02 .эк2 { gap:22px!important; }
+  body.preview-kiln-page #экран-02 .эк2__лево { gap:20px!important; }
+  body.preview-kiln-page #экран-02 .секция__шапка { gap:12px!important; }
+  body.preview-kiln-page #экран-02 .лента { row-gap:16px!important; }
+  body.preview-kiln-page #экран-02 .запись { gap:12px!important;padding-block:16px!important; }
+  body.preview-kiln-page #экран-02 .виды { margin-top:20px!important;gap:8px!important; }
+
+  body.preview-kiln-page #экран-07 { padding-block:24px!important; }
+  body.preview-kiln-page #экран-07 .кн-шапка { margin-bottom:16px!important;gap:8px!important; }
+  body.preview-kiln-page #экран-07 .кн-тело { gap:12px!important; }
+  body.preview-kiln-page #экран-07 .кн-карточки { gap:10px!important; }
+  body.preview-kiln-page #экран-07 .кн-карточка { padding-block:12px!important;row-gap:6px!important; }
+  body.preview-kiln-page #экран-07 .кн-финал { margin-top:12px!important;padding-top:18px!important;gap:12px!important; }
+  body.preview-kiln-page #экран-07 .кн-подвал { margin-top:16px!important;padding-top:12px!important;gap:8px!important; }
+}
+
+@media (min-width:900px) {
+  body.preview-kiln-page #экран-1 .preview-booking-note {
+    position:static!important;
+    inset:auto!important;
+    transform:none!important;
+    margin:9px auto 0!important;
+  }
+  body.preview-kiln-page #экран-1 { padding-bottom:20px!important; }
+
+  body.preview-kiln-page #экран-06 { padding-block:44px!important; }
+  body.preview-kiln-page #экран-06 .шапка6 { margin-bottom:24px!important; }
+  body.preview-kiln-page #экран-06 .лента-вк { gap:18px!important; }
+  body.preview-kiln-page #экран-06 .лента-вк .запись { gap:12px!important; }
+  body.preview-kiln-page #экран-06 .лента-вк .запись__текст { gap:6px!important; }
+  body.preview-kiln-page #экран-06 .сообщество { margin-top:24px!important;margin-bottom:40px!important; }
+  body.preview-kiln-page #экран-06 .вопросы .вопрос { margin-bottom:10px!important; }
+}
+
+@media (min-width:900px) and (max-height:700px) {
+  body.preview-kiln-page #экран-1 h1 {
+    font-size:clamp(42px,5.4vw,72px)!important;
+    gap:12px;
+  }
+  body.preview-kiln-page #экран-1 .первый-экран__действие { margin-top:16px!important; }
+}

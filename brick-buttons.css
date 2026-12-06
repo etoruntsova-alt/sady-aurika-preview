@@ -1,0 +1,135 @@
+.preview-brick-button{position:relative!important;isolation:isolate;border-color:transparent!important}
+.preview-button-bricks{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;max-width:none!important;display:block!important;z-index:5;pointer-events:none!important;overflow:visible!important;filter:none!important;transform:none!important}
+.preview-brick-button:focus-visible{outline-offset:7px!important}
+.кнопка--главная>.preview-button-bricks,.кнопка--пульс>.preview-button-bricks,.липкая-кнопка .preview-button-bricks{display:none!important}
+#экран-1 .preview-media-controls .preview-brick-button{inset:auto!important;translate:none!important}
+
+/* The approved kiln arch, scaled as one piece with each photograph. */
+.preview-kiln-page :is(#экран-02 .арка,#экран-03 .г-арка,#экран-04 .этап__арка,#экран-05 figure.арка,#экран-06 .запись .фото){position:relative;isolation:isolate;border:0!important;padding:0!important;clip-path:none!important;border-radius:50% 50% 0 0 / 50% 50% 0 0!important;overflow:hidden!important}
+.preview-kiln-page #экран-03 .г-арка__окно{inset:0;clip-path:none;border-radius:inherit}
+.preview-kiln-page #экран-05 figure.арка img{clip-path:none}
+.preview-kiln-page #экран-06 .запись .фото img{clip-path:none}
+.preview-arch-bricks{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;display:block!important;max-width:none!important;z-index:3;pointer-events:none!important;overflow:visible!important;filter:none!important;transform:none!important}
+.preview-kiln-arch>.фото__подпись{z-index:4}
+.preview-kiln-page #экран-05 figure.арка::after{box-shadow:none}
+
+/* Confirmation is part of the booking action, including the mobile layout. */
+#экран-1 .первый-экран__действие{flex-direction:column;align-items:stretch;gap:9px}
+#экран-1 .preview-booking-note{margin:0;max-width:36em;font-size:13px;line-height:1.4;color:var(--цвет-текст-мягкий);text-align:center}
+@media(max-width:899px){
+ #экран-1 .первый-экран__картинка.картинка--арка{min-height:var(--preview-arch-min-height,168px)!important}
+ #экран-1 .preview-booking-note{font-size:13px;line-height:1.35}
+}
+@media(max-width:899px) and (max-height:500px) and (orientation:landscape){
+ #экран-1{padding-block:12px!important}
+ #экран-1>.блок__внутри{display:grid!important;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:12px 18px;align-items:center}
+ #экран-1 .первый-экран__текст{grid-column:1;grid-row:1;padding:0!important}
+ #экран-1 h1{font-size:clamp(22px,3.2vw,28px);line-height:1.12;margin-bottom:12px!important}
+ #экран-1 .первый-экран__действие{margin-bottom:0!important}
+ #экран-1 .первый-экран__картинка.картинка--арка{grid-column:2;grid-row:1;order:0;height:clamp(112px,calc(100svh - var(--preview-header-height) - 32px),200px)!important;min-height:112px!important;margin:0!important}
+ #экран-1 .двери{grid-column:1/-1;grid-row:2}
+}
+
+/* 13 November: one fine masonry contour for the light information cards. */
+.preview-brick-card{position:relative;isolation:isolate;border-color:transparent!important}
+.preview-card-bricks{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;max-width:none!important;display:block!important;z-index:5;pointer-events:none!important;overflow:visible!important;filter:none!important;transform:none!important}
+
+/* The green actions form a separate, quiet family without masonry. */
+.preview-kiln-page .preview-green-action,
+.preview-kiln-page #экран-07 .кн-карточка .preview-green-action{background:var(--цвет-акцент)!important;color:var(--цвет-на-акценте)!important;border:1px solid transparent!important;border-radius:var(--кнопка-радиус);box-shadow:inset 0 1px 0 color-mix(in srgb,var(--цвет-на-акценте) 15%,transparent),0 3px 0 color-mix(in srgb,var(--цвет-акцент) 75%,var(--цвет-тёмный-фон));text-decoration:none}
+.preview-kiln-page .preview-green-action:hover,
+.preview-kiln-page #экран-07 .кн-карточка .preview-green-action:hover{background:var(--цвет-акцент-тёмный)!important}
+.preview-green-action>.preview-button-bricks,summary>.preview-button-bricks{display:none!important}
+#экран-03 .г-кнопка{min-height:64px;height:auto;white-space:normal;line-height:1.3;padding:12px 18px;overflow-wrap:anywhere}
+#экран-07 .кн-карточка .кнопка{height:68px;min-height:68px;max-height:none;box-sizing:border-box;padding:10px 14px;font-size:16px;line-height:1.3;white-space:normal;overflow-wrap:normal}
+#экран-07 .preview-shop-link{flex-direction:column;gap:0}
+#экран-07 .preview-shop-link span{display:block;white-space:nowrap}
+
+/* Five excursion sets use equal cards, with centered tablet rows. */
+#экран-02 .виды{align-items:stretch}
+#экран-02 .вид{min-width:0;grid-column:auto!important}
+#экран-02 .вид h3{font-size:clamp(18px,1.5vw,22px);line-height:1.3;text-wrap:balance}
+#экран-02 .вид p.вид__цена{margin-top:auto;padding-top:12px}
+@media(min-width:1100px){
+ #экран-02 .виды{grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+ #экран-02 .вид{padding:22px 18px}
+ #экран-02 .вид h3{min-height:2.6em}
+}
+@media(min-width:650px) and (max-width:1099px){
+ #экран-02 .виды{grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+ #экран-02 .вид{grid-column:span 2!important}
+ #экран-02 .вид:nth-child(4){grid-column:2/span 2!important}
+ #экран-02 .вид:nth-child(5){grid-column:4/span 2!important}
+}
+@media(max-width:649px){#экран-02 .виды{grid-template-columns:minmax(0,1fr)}}
+
+/* The desktop photo strip no longer stretches to the booking panel height. */
+@media(min-width:900px){
+ #экран-02 .эк2{align-items:start}
+ #экран-02 .эк2__лево{grid-template-rows:auto auto}
+ #экран-02 .лента{height:auto;min-height:0;align-items:start}
+ #экран-02 .лента .арка{height:clamp(260px,22vw,320px);min-height:0;max-height:none;align-self:start}
+ #экран-02 .лента .арка:nth-child(3)::before,
+ #экран-02 .лента .арка:nth-child(4)::before{content:"";display:block!important;position:absolute;inset:0;background-position:center;background-size:cover;filter:blur(10px);transform:scale(1.05);opacity:.65}
+ #экран-02 .лента .арка:nth-child(3)::before{background-image:url('img/00-pech.webp')}
+ #экран-02 .лента .арка:nth-child(4)::before{background-image:url('img/master-krug.webp')}
+ #экран-02 .лента .арка:nth-child(3) img{inset:12px 0 0!important;width:100%!important;height:calc(100% - 12px)!important;transform:none!important;object-fit:contain!important;object-position:50% 100%!important}
+ #экран-02 .лента .арка:nth-child(4) img{position:absolute!important;inset:12px 0 0!important;width:100%!important;height:calc(100% - 12px)!important;transform:none!important;object-fit:cover!important;object-position:50% 0%!important}
+}
+
+/* The factory store is an open composition with a calm, readable heading. */
+#экран-03 .г-завод{background:transparent!important;border:0!important;box-shadow:none!important;padding:0}
+#экран-03 .г-завод h3{font-size:clamp(20px,1.7vw,26px);line-height:1.25;letter-spacing:normal;overflow-wrap:normal;word-break:normal;text-wrap:balance;margin:0}
+#экран-03 .г-бейдж{background:none;color:var(--цвет-акцент-тёмный);border:0;border-radius:0;padding:0;gap:.5em;line-height:1.3}
+#экран-03 .г-текст{padding-block:12px;gap:18px}
+
+/* Photos stand on the page, with no beige pedestal underneath. */
+#экран-05 .история__карточка,
+#экран-06 .лента-вк .запись{background:transparent!important;border:0!important;box-shadow:none!important}
+#экран-05 .история__карточка{padding:0;gap:16px}
+#экран-06 .лента-вк .запись{padding:0}
+#экран-04 .этап__номер{display:none!important}
+#экран-04 .этап__текст{padding-top:8px}
+#экран-06 .кикер{background:var(--цвет-акцент);color:var(--цвет-на-акценте)}
+
+/* Proposed FAQ: rounded cards, a green rule, native interactive disclosure. */
+#экран-06 .вопросы{gap:16px;align-items:start}
+#экран-06 .вопрос{overflow:hidden;background:var(--цвет-фон-карточки);border:1px solid color-mix(in srgb,var(--цвет-акцент) 22%,transparent);border-left:3px solid color-mix(in srgb,var(--цвет-акцент) 55%,var(--цвет-фон-карточки));border-radius:22px;box-shadow:0 5px 18px color-mix(in srgb,var(--цвет-текст) 5%,transparent)}
+#экран-06 .вопрос summary{position:relative;padding:20px 22px;gap:16px;line-height:1.4;border:0;background:transparent;min-height:76px;list-style:none}
+#экран-06 .вопрос summary:hover{background:color-mix(in srgb,var(--цвет-акцент) 5%,var(--цвет-фон-карточки))}
+#экран-06 .вопрос[open]{border-color:var(--цвет-акцент);border-left-color:var(--цвет-акцент)}
+#экран-06 .вопрос[open] summary{background:color-mix(in srgb,var(--цвет-акцент) 7%,var(--цвет-фон-карточки));color:var(--цвет-акцент-тёмный)}
+#экран-06 .вопрос__шеврон{flex:0 0 28px;width:28px;height:28px;padding:5px;box-sizing:border-box;border-radius:50%;color:var(--цвет-акцент);background:color-mix(in srgb,var(--цвет-акцент) 9%,var(--цвет-фон-карточки))}
+#экран-06 .вопрос__тело{padding:18px 22px 22px;line-height:1.6}
+@media(max-width:649px){
+ #экран-06 .вопрос summary{padding:18px;gap:12px;font-size:16px;min-height:72px}
+ #экран-06 .вопрос__тело{padding:16px 18px 20px}
+}
+
+/* Center the complete label and every wrapped line on both viewports. */
+.preview-kiln-page :is(.кнопка,.шапка__меню a,.запись__ссылка,button,.слоты li){display:inline-flex;align-items:center;justify-content:center;text-align:center;white-space:normal;text-wrap:balance;overflow-wrap:normal;word-break:normal}
+.preview-action-label{display:block;min-width:0;max-width:100%;text-align:center;white-space:normal;text-wrap:balance;line-height:inherit;overflow-wrap:normal;word-break:normal}
+.preview-kiln-page .дверь{align-items:center;text-align:center}
+.preview-kiln-page .дверь :is(b,span){width:100%;text-align:center;text-wrap:balance}
+#экран-07 .preview-shop-link{align-items:center;justify-content:center;text-align:center}
+#экран-06 .вопрос summary{display:grid;grid-template-columns:28px minmax(0,1fr) 28px;align-items:center;justify-content:stretch;text-align:center}
+#экран-06 .вопрос summary>.preview-action-label{grid-column:2;grid-row:1;text-align:center}
+#экран-06 .вопрос__шеврон{grid-column:3;grid-row:1;justify-self:center}
+@media(max-width:349px){
+ .preview-kiln-page .кнопка{font-size:16px;padding-inline:16px}
+}
+
+/* Master photographs and the closing invitation sit directly on the page. */
+#экран-04 .этап{background:transparent!important;border:0!important;box-shadow:none!important;padding:0}
+#экран-04 .этап__текст{padding:8px 4px 0}
+#экран-1 .дверь.preview-green-action :is(b,span){color:var(--цвет-на-акценте)}
+#экран-07 .кн-финал{background:transparent;color:var(--цвет-текст);box-shadow:none;border-radius:0;border-top:1px solid var(--цвет-линия);padding:clamp(28px,4vw,48px) 0 8px}
+#экран-07 .кн-финал h3{color:var(--цвет-текст)}
+#экран-07 .кн-финал p{color:var(--цвет-текст-мягкий)}
+@media(max-width:899px){
+ #экран-07 .кн-финал{text-align:center;justify-items:center}
+ #экран-07 .кн-финал .кн-действие{width:100%;justify-items:center;padding-inline:16px;box-sizing:border-box}
+}
+@media(max-width:899px) and (max-height:500px) and (orientation:landscape){
+ #экран-1 .первый-экран__действие{padding-inline:8px}
+}

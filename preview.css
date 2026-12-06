@@ -1,0 +1,30 @@
+@font-face{font-family:Montserrat;font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/Montserrat.woff2) format("woff2")}
+@font-face{font-family:"Open Sans";font-style:normal;font-weight:300 800;font-display:swap;src:url(fonts/OpenSans.woff2) format("woff2")}
+html{scroll-padding-top:calc(var(--preview-header-height,160px) + 12px)}
+.preview-sticky-header{position:sticky;top:0;z-index:1000;background:var(--цвет-фон);color:var(--цвет-текст);width:100%}
+.preview-sticky-header .шапка--сайт{position:relative;inset:auto;display:flex;align-items:center;flex-wrap:nowrap;width:100%;max-width:none;height:auto;min-height:0;margin:0;padding:12px clamp(16px,3.5vw,50px);gap:20px}
+.preview-sticky-header .шапка__лого{flex:0 0 auto}
+.preview-sticky-header .шапка__эмблема{height:120px!important;width:auto!important}
+.preview-sticky-header .шапка__тел{margin-left:auto;flex:0 0 auto}
+.preview-sticky-header .шапка__меню{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:stretch;gap:10px;flex:1 1 auto;max-width:700px}
+.preview-sticky-header .шапка__меню a{display:flex;align-items:center;justify-content:center;min-height:44px;height:100%;text-align:center;line-height:1.2;white-space:normal;padding:7px 8px;font-size:clamp(14px,1.2vw,17px)}
+#экран-1 .первый-экран__картинка.картинка--арка{border:0;isolation:isolate;border-radius:50% 50% 0 0 / 50% 50% 0 0;overflow:hidden}
+#экран-1 .первый-экран__картинка .preview-kiln-bricks{position:absolute!important;inset:0;width:100%!important;height:100%!important;z-index:2;object-fit:fill!important;pointer-events:none;mask:none!important;-webkit-mask:none!important}
+#экран-1 .preview-media-controls{position:absolute;z-index:4;right:calc(7.5% + 2px);bottom:calc(6.7% + 4px);display:flex;gap:6px}
+#экран-1 .preview-media-controls :is(.звук-арки,.preview-pause){position:static;translate:none;width:44px;height:44px;min-height:44px;padding:0;display:flex;align-items:center;justify-content:center;border:1px solid var(--цвет-тёмный-текст);border-radius:50%;background:var(--цвет-тёмный-фон);color:var(--цвет-тёмный-текст);cursor:pointer}
+#экран-1 .preview-pause svg{width:20px;height:20px;fill:currentColor}
+#экран-1 .preview-pause .play{display:none}
+#экран-1 .preview-pause[aria-pressed=true] .play{display:block}
+#экран-1 .preview-pause[aria-pressed=true] .pause{display:none}
+.preview-sticky-header :is(a,button):focus-visible,#экран-1 button:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media(min-width:900px){#экран-1 .первый-экран__картинка.картинка--арка{height:clamp(230px,calc(100svh - var(--preview-header-height,145px) - 85px),620px)!important;min-height:230px!important;max-height:620px!important;width:auto!important;aspect-ratio:5/4!important}}
+@media(max-width:899px){
+ .preview-sticky-header .шапка--сайт{flex-wrap:wrap;padding:6px 16px;gap:6px 12px}
+ .preview-sticky-header .шапка__эмблема{height:50px!important}
+ .preview-sticky-header .шапка__меню{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:1fr;order:3;flex:0 0 100%;width:100%;max-width:none;overflow:visible;padding:0;gap:6px}
+ .preview-sticky-header .шапка__меню a{font-size:clamp(13px,3.5vw,16px);padding:7px 5px}
+ #экран-1 .первый-экран__картинка.картинка--арка{height:var(--preview-arch-height,200px)!important;min-height:168px!important;max-height:420px!important;width:auto!important;max-width:80%!important;aspect-ratio:4/5!important;margin-top:8px!important;margin-bottom:8px!important}
+ #экран-1 h1{font-size:clamp(26px,7.2vw,36px);line-height:1.12;margin-top:0!important}
+ #экран-1 .первый-экран__действие{margin:0 0 12px!important}
+ #экран-1 .первый-экран__действие .кнопка--главная{font-size:clamp(16px,4.7vw,20px);line-height:1.25;min-height:64px;height:auto;padding:10px 16px}
+}
