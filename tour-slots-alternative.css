@@ -1331,3 +1331,39 @@
   }
   body.preview-kiln-page #экран-1 .первый-экран__действие { margin-top:16px!important; }
 }
+
+/* Local map previews: 2026-12-06 */
+#экран-03 .map-preview,
+#экран-07 .map-preview {
+  color: var(--цвет-текст);
+  text-decoration: none;
+  isolation: isolate;
+}
+#экран-03 .map-preview > img,
+#экран-07 .map-preview > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+#экран-03 .map-preview__label,
+#экран-07 .map-preview__label {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  right: 16px;
+  width: fit-content;
+  max-width: calc(100% - 32px);
+  padding: 10px 14px;
+  border-radius: var(--радиус);
+  background: var(--цвет-фон-карточки);
+  box-shadow: var(--тень-чип);
+  font-size: var(--кегль-мелкий);
+  font-weight: 700;
+  line-height: 1.4;
+}
+#экран-03 .map-preview:focus-visible,
+#экран-07 .map-preview:focus-visible {
+  outline: 3px solid var(--цвет-акцент);
+  outline-offset: -6px;
+}
