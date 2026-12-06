@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Сады Аурики — гончарное производство в Гавриловом Яме: экскурсии, мастер-классы, керамика</title>
+<meta name="description" content="Приезжайте посмотреть, как рождается керамика: экскурсии на гончарное производство в Гавриловом Яме, мастер-классы, магазин на заводе.">
+
+<link rel="canonical" href="https://etoruntsova-alt.github.io/sady-aurika-preview/dark/">
+<meta property="og:title" content="Сады Аурики — гончарное производство в Гавриловом Яме: экскурсии, мастер-классы, керамика">
+<meta property="og:description" content="Приезжайте посмотреть, как рождается керамика: экскурсии на гончарное производство в Гавриловом Яме, мастер-классы, магазин на заводе.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "ПО «Сады Аурики»",
+  "@id": "https://садыаурики.рф/#org",
+  "alternateName": [
+    "Сады Аурики",
+    "Gardens of Aurica",
+    "ПО Сады Аурики"
+  ],
+  "url": "https://садыаурики.рф/"
+}
+</script>
+
+
+
+<link rel="stylesheet" href="style.css">
+<style>
+:root {
+  --шрифт-заголовков: Montserrat, system-ui, sans-serif;  --шрифт-текста: 'Open Sans', -apple-system, 'Segoe UI', sans-serif;
+  --цвет-фон: #FBF3E6;  --цвет-фон-2: #F3E6D0;  --цвет-фон-карточки: #FBF3E6;
+  --цвет-текст: #2B1B10;  --цвет-текст-мягкий: #6A5645;  --цвет-текст-тихий: #7A6755;
+  --цвет-акцент: #58800D;  --цвет-акцент-тёмный: #3F5F08;  --цвет-акцент-яркий: #7FA61A;  --цвет-на-акценте: #FBF3E6;
+  --цвет-акцент-глубже: #2F4A06;  --цвет-акцент-маркер: #6A9214;
+  --цвет-линия: #E3D3B8;
+  --цвет-тёмный-фон: #2B1A0F;  --цвет-тёмный-фон-2: #3A2314;  --цвет-тёмный-текст: #FBF3E6;
+  --цвет-тёмный-фон-3: #24160C;  --цвет-тёмный-фон-4: #1D110A;
+  --цвет-тёплый: #D9A441;  --цвет-тёплый-мягкий: #EBCB8A;
+  --цвет-стекло: color-mix(in srgb, #2B1A0F 86%, transparent);
+  --тень: 0 12px 34px color-mix(in srgb, #2B1A0F 6%, transparent);
+  --тень-чип: 0 10px 30px color-mix(in srgb, #2B1A0F 12%, transparent);
+  --тень-глубокая: 0 24px 60px color-mix(in srgb, #2B1A0F 35%, transparent);
+  --тень-спутник: 0 30px 60px color-mix(in srgb, #2B1A0F 70%, transparent);
+  --тень-плиты: 0 40px 100px color-mix(in srgb, #2B1A0F 70%, transparent);
+  --кегль-h1: 40px;  --кегль-h2: clamp(36px, 5.76vw, 58px);
+  --кегль-текст: clamp(19px, 1.2vw, 20px);  --кегль-лид: clamp(20px, 1.44vw, 23px);
+  --кегль-мелкий: 17px;  --кегль-кикер: clamp(17px, 1.32vw, 18px);
+  --кегль-цифра: 36px;  --разрядка-кикера: .03em;
+  --отступ-секции: clamp(36px, 4.6vw, 60px);  --отступ-блока: clamp(14px, 1.6vw, 22px);
+  --отступ-секции-тихо: clamp(28px, 3.6vw, 46px);  --отступ-секции-громко: clamp(44px, 5.6vw, 76px);
+  --ширина: 1400px;  --ширина-колонки: 560px;  --радиус: 18px;  --радиус-малый: 8px;
+  --радиус-карточки: 20px;  --радиус-плитки: 24px;  --радиус-телефон: 46px;  --кнопка-радиус: 999px;
+  --радиус-модуля: 18px;  --нить: 2px;
+  --плавность: cubic-bezier(.2, .7, .2, 1);  --длительность: .25s;
+  --цвет-тёплый-тёмный: #8D661C;
+}
+@media (min-width: 900px) {
+  :root { --кегль-h1: clamp(55px, 5.28vw, 74px); }
+}
+:root, .светлый { --цвет-кнопки: #3F5F08; --цвет-на-кнопке: #FBF3E6; --цвет-кнопки-навёл: #263905; }
+.тёмный { --цвет-кнопки: #7FA61A; --цвет-на-кнопке: #2B1A0F; --цвет-кнопки-навёл: #9AC920; }
+
+</style>
+<script>
+(function () {
+  var ЭТАЛОН = 0.535;                  // очко Open Sans — текстовой гарнитуры утверждённых макетов
+  var ПОТОЛОК = 1.2, МЁРТВАЯ = 0.02;   // выше потолка расползается раскладка; ближе к единице не трогаем вовсе
+  var КОМПЬЮТЕР = "(min-width: 900px)";
+  var ТОКЕНЫ = ["--кегль-текст", "--кегль-лид", "--кегль-мелкий", "--кегль-кикер"];
+  var корень = document.documentElement;
+  var холст = document.createElement("canvas").getContext("2d");
+  var ждём = 0;
+
+  function мера(буква) { var м = холст.measureText(буква); return (м && м.actualBoundingBoxAscent) || 0; }
+
+  function применить() {
+    ждём = 0;
+    if (!холст) { return; }
+
+    for (var i = 0; i < ТОКЕНЫ.length; i++) { корень.style.removeProperty(ТОКЕНЫ[i]); }
+    var стиль = getComputedStyle(корень), стек = стиль.getPropertyValue("--шрифт-текста").trim();
+    if (!стек) { return; }
+    холст.font = "400 100px " + стек;
+
+    var очко = Math.max(мера("х"), мера("x")) / 100;
+    if (!(очко > 0)) { return; }
+    var k = Math.round(Math.min(ПОТОЛОК, Math.max(1, ЭТАЛОН / очко)) * 1000) / 1000;
+    if (k - 1 < МЁРТВАЯ || !matchMedia(КОМПЬЮТЕР).matches) { k = 1; }
+    корень.setAttribute("data-очко", очко.toFixed(3));      // чтобы проверка могла сказать числа вслух
+    корень.setAttribute("data-поправка", k.toFixed(3));
+    if (k === 1) { return; }
+    for (i = 0; i < ТОКЕНЫ.length; i++) {
+      var было = стиль.getPropertyValue(ТОКЕНЫ[i]).trim();
+      if (было) { корень.style.setProperty(ТОКЕНЫ[i], "calc((" + было + ") * " + k + ")"); }
+    }
+  }
+
+  применить();
+
+  if (document.fonts && document.fonts.ready) { document.fonts.ready.then(применить); }
+
+  addEventListener("resize", function () { ждём = ждём || requestAnimationFrame(применить); });
+})();
+</script>
+<link rel="stylesheet" href="site-improvements.css">
+<meta name="robots" content="noindex, nofollow, noarchive, noimageindex, nosnippet">
+<meta name="googlebot" content="noindex, nofollow, noarchive, noimageindex, nosnippet">
+<meta name="yandex" content="noindex, nofollow, noarchive, noimageindex, nosnippet">
+</head>
+<body class="с-липкой-кнопкой">
+<section class="блок блок--первый-экран первый-экран--разворот тёмный" id="экран-1" data-тип="первый-экран" data-схема="разворот" data-ключ-макета="светлая" data-картинка="фото"><div class="стык стык--низ" aria-hidden="true" style="--стык-сосед: var(--цвет-тёмный-фон-2, var(--цвет-тёмный-фон))"></div>
+  <header class="шапка шапка--сайт">
+    <a class="шапка__лого" href="#экран-1"><img class="шапка__эмблема" width="1000" height="803" src="img/logo-lossless.webp" alt="Сады Аурики — эмблема" fetchpriority="high" decoding="async" loading="eager"><span class="шапка__слово"><b>Сады Аурики</b><i>производственное объединение</i></span></a>
+    <nav class="шапка__меню" aria-label="Разделы сайта"><a href="#экран-02">Экскурсии</a><a href="#экран-05">О нас / события</a><a href="#экран-03">Где купить</a><a href="#экран-07">Контакты</a></nav>
+    <a class="шапка__тел" href="tel:+79092780053">+7 (909) 278-00-53</a>
+  </header>
+  <span class="пятно пятно--1"></span><span class="пятно пятно--2"></span>
+  <div class="блок__внутри">
+    <div class="первый-экран__текст">
+      <p class="кикер"><svg class="иконка" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M13 2L4 14h7l-1 8 9-12h-7z"/>
+</svg>Гончарное производство · Гаврилов-Ям</p>
+      <h1>Из глины и огня красота<span class="делитель"> —</span> <span class="хвост">в ваш <em class="акцент">сад</em></span></h1>
+      <p class="лид">Экскурсии на производство, мастер-классы и керамика для сада и дома — всё в одном месте, куда стоит приехать</p>
+      <div class="первый-экран__действие"><a class="кнопка кнопка--главная" href="https://vk.me/po_gardens_of_aurica">Экскурсии: выбрать дату и время</a></div>
+    </div>
+    <figure class="картинка картинка--фото картинка--арка первый-экран__картинка" style="--лицо-в-кадре: .22">
+      <picture><source media="(max-width: 899px)" srcset="img/00-pech.webp"><img src="img/00-pech.webp" alt="Из глины и огня в ваш сад" data-лицо="50,22" fetchpriority="high" width="1400" height="1946" decoding="async" loading="eager"></picture>
+    </figure>
+    <div class="двери"><a class="дверь" href="#экран-05"><b>О нас / события</b><span>мастера, парк печей, сад скульптур</span></a><a class="дверь" href="#экран-02"><b>Экскурсии и мастер-классы</b><span>в удобные вам дату и время, с мастер-классом или без</span></a><a class="дверь" href="https://садыаурики.рф"><b>Магазин и опт</b><span>переход на отдельный сайт магазина</span></a></div>
+  </div>
+</section>
+<section class="блок блок--прайс-лист тёмный второй фон--пятна" id="экран-02" data-тип="прайс-лист" data-вёрстка="своя"><div class="стык стык--верх" aria-hidden="true" style="--стык-сосед: var(--цвет-тёмный-фон)"></div><div class="стык стык--низ" aria-hidden="true" style="--стык-сосед: var(--цвет-тёмный-фон)"></div>
+<div class="блок__внутри">
+  <div class="эк2">
+    <div class="эк2__лево">
+      <header class="секция__шапка">
+        <p class="кикер">Экскурсии · мастер-классы · события</p>
+        <h2>Приезжайте посмотреть, как рождается керамика</h2>
+        <p class="секция__лид">Увидеть разнообразие глин и работу мастеров своими глазами</p>
+      </header>
+      <div class="лента" role="group" aria-label="Фотографии производства">
+        <figure class="фото арка"><img src="img/glina.webp" alt="Большая гора красной глины в заготовительном цехе" loading="lazy" decoding="async" width="1400" height="1050"><figcaption class="фото__подпись"><span class="плашка">Разнообразие видов глины</span></figcaption></figure>
+        <figure class="фото арка"><img src="img/krug-vk20.webp" alt="Глиняная амфора с отверстиями на гончарном круге на рабочем столе в цехе" loading="lazy" decoding="async" width="453" height="604"><figcaption class="фото__подпись"><span class="плашка">Технологии изготовления изделий</span></figcaption></figure>
+        <figure class="фото арка"><img src="img/00-pech.webp" alt="Изделия на полках внутри дровяной печи после обжига" loading="lazy" decoding="async" width="1400" height="1946"><figcaption class="фото__подпись"><span class="плашка">Способы обжига изделий</span></figcaption></figure>
+        <figure class="фото арка арка--лево"><img src="img/master-krug.webp" alt="Мастер формует глиняный сосуд на гончарном круге" loading="lazy" decoding="async" width="1200" height="1947"><figcaption class="фото__подпись"><span class="плашка">Волшебство в руках гончара</span></figcaption></figure>
+      </div>
+    </div>
+    <aside class="запись" aria-label="Запись на экскурсию">
+      <h3>Запись по времени</h3>
+      <div class="смена">
+        <p class="смена__имя">Выходные</p>
+        <ul class="слоты"><li>10:00</li><li>12:00</li><li>14:00</li></ul>
+      </div>
+      <div class="смена">
+        <p class="смена__имя">Будни</p>
+        <ul class="слоты"><li>9:00</li><li>11:00</li><li>13:00</li><li>15:00</li><li>17:00</li></ul>
+      </div>
+      <div class="факт">
+        <p><b>Продолжительность:</b> экскурсия длится от 1 ч 20 мин до 1 ч 40 мин в зависимости от выбранной экскурсии</p>
+      </div>
+      <div class="действие-секции">
+        <a class="кнопка кнопка--главная" href="https://vk.me/po_gardens_of_aurica">Выбрать дату и время</a>
+        <p class="запись__заметка">Заявка уйдёт личным сообщением в сообщество «Сады Аурики». Время подтвердит администратор.</p>
+      </div>
+    </aside>
+  </div>
+  <ul class="виды">
+    <li class="вид"><h3>Индивидуальные</h3><p>Для семьи и небольшой компании</p><p class="вид__цена">550 ₽ с человека, до 10 человек</p></li>
+    <li class="вид"><h3>Групповые</h3><p>Для школ, детских садов и организованных групп</p><p class="вид__цена">550 ₽ с каждого участника<small>Группа от 10 до 50 человек, больше 25 делится на две</small></p></li>
+    <li class="вид"><h3>Сборные</h3><p>В назначенные даты, можно присоединиться к другим гостям</p><p class="вид__цена">Цена уточняется</p></li>
+    <li class="вид"><h3>С мастер-классом или без</h3><p>Магнит из глины методом оттиска, роспись глиняных изделий, индивидуальный мастер-класс на гончарном круге</p><p class="вид__цена">Цены мастер-классов уточняются</p></li>
+    <li class="вид"><h3>Событийные</h3><p>День рождения в «Садах Аурики» · Глиняный антистресс, или Чего хотят женщины · Яркая осень в «Садах Аурики» · Интерактивная программа «Дача-пати»</p><p class="вид__цена">Цена уточняется</p></li>
+  </ul>
+</div>
+</section>
+<section class="блок блок--контакты тёмный" id="экран-03" data-тип="контакты" data-вёрстка="своя"><div class="стык стык--верх" aria-hidden="true" style="--стык-сосед: var(--цвет-тёмный-фон-2, var(--цвет-тёмный-фон))"></div><div class="стык стык--низ" aria-hidden="true" style="--стык-сосед: var(--цвет-тёмный-фон-2, var(--цвет-тёмный-фон))"></div>
+<div class="блок__внутри">
+  <div class="секция__шапка">
+    <p class="кикер">Где купить</p>
+    <div class="г-шапка-низ">
+      <h2>Керамику<br>можно купить там,<br>где её создают.</h2>
+      <p class="лид секция__лид">Приезжайте в магазин на заводе в Гавриловом Яме или выберите удобную точку — склад-магазин, маркетплейс или сайт магазина</p>
+    </div>
+  </div>
+  <div class="г-сетка секция__тело">
+    <div class="г-верх">
+      <article class="г-карточка г-завод">
+        <div class="г-арка">
+          <div class="г-арка__окно">
+            <figure class="фото г-слайд"><img class="г-кадр" src="img/sklad-1.webp" alt="Склад-магазин: полки с расписной керамикой" loading="lazy" decoding="async" width="1400" height="1050"></figure>
+            <figure class="фото г-слайд"><img class="г-кадр" src="img/sklad-2.webp" alt="Глазурованные вазы на витрине магазина" loading="lazy" decoding="async" width="1400" height="1050"></figure>
+            <figure class="фото г-слайд"><img class="г-кадр" src="img/sklad-3.webp" alt="Горшки и кувшины на стеллаже магазина" loading="lazy" decoding="async" width="1400" height="1867"></figure>
+            <figure class="фото г-слайд"><img class="г-кадр" src="img/sklad-4.webp" alt="Глиняные горшки с крышками, изделия целиком" loading="lazy" decoding="async" width="1400" height="1050"></figure>
+            <div class="г-точки" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          </div>
+        </div>
+        <div class="г-текст">
+          <span class="г-бейдж"><svg class="иконка" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/>
+</svg>Гаврилов-Ям</span>
+          <h3>Магазин на заводе</h3>
+          <ul class="г-строки">
+            <li><svg class="иконка" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 21s-6-5.5-6-11a6 6 0 0 1 12 0c0 5.5-6 11-6 11z"/>
+  <circle cx="12" cy="10" r="2"/>
+</svg><span><b>Адрес</b>Ярославская область, г. Гаврилов-Ям, ул. Радищева, д. 20</span></li>
+            <li><svg class="иконка" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="12" cy="12" r="9"/>
+  <path d="M12 7v5l3.5 2"/>
+</svg><span><b>Часы работы</b>пн–пт с 9:00 до 18:00, сб–вс с 10:00 до 15:00</span></li>
+          </ul>
+        </div>
+      </article>
+      <figure class="фото г-карта">
+        <iframe class="я-карта" width="100%" height="100%" style="width:100%;height:100%" src="https://yandex.ru/map-widget/v1/?ll=39.867722%2C57.32385&amp;z=17&amp;pt=39.867722%2C57.325111%2Cpm2rdm&amp;l=map" title="Схема проезда на Яндекс.Картах: Гаврилов-Ям, ул. Радищева, 20" allowfullscreen></iframe>
+        <figcaption class="г-проезд">
+          <strong>Схема проезда · ул. Радищева, 20</strong>
+          <span>Координаты точки: 57°19'30.4"N 39°52'03.8"E</span>
+          <a class="кнопка г-кнопка" href="https://yandex.ru/maps/?text=Гаврилов-Ям%2C%20ул.%20Радищева%2C%2020">Построить маршрут</a>
+        </figcaption>
+      </figure>
+    </div>
+    <div class="г-низ">
+      <article class="г-карточка г-точка">
+        <svg class="иконка" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/>
+</svg>
+        <h3>Склад-магазин в Ярославле</h3>
+        <p>Московское шоссе, 9 км, стр. 18</p>
+        <p>пн–пт 9:00–18:00, сб 10:00–16:00, вс выходной</p>
+        <a class="кнопка кнопка--контур г-кнопка" href="https://садыаурики.рф">Перейти на сайт садыаурики.рф</a>
+      </article>
+      <article class="г-карточка г-точка">
+        <svg class="иконка" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="9" cy="8" r="3.5"/>
+  <circle cx="17" cy="9" r="2.5"/>
+  <path d="M3 20a6 6 0 0 1 12 0M15 20a4 4 0 0 1 6 0"/>
+</svg>
+        <h3>Wildberries</h3>
+        <p>Бренд «Сады Аурики» на маркетплейсе</p>
+        <a class="кнопка кнопка--контур г-кнопка" href="https://www.wildberries.ru/brands/sady-auriki">Перейти на Wildberries</a>
+      </article>
+      <article class="г-карточка г-точка">
+        <svg class="иконка" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M7 3h7l5 5v13H7z"/>
+  <path d="M14 3v5h5M10 13h5M10 17h5"/>
+</svg>
+        <h3>Для магазинов и оптовиков</h3>
+        <p>Переход на сайт магазина</p>
+        <a class="кнопка кнопка--контур г-кнопка" href="https://садыаурики.рф">Перейти на сайт магазина</a>
+      </article>
+    </div>
+  </div>
+</div>
+</section>
+<section class="блок блок--решение тёмный второй" id="экран-04" data-тип="решение" data-вёрстка="своя"><div class="стык стык--верх" aria-hidden="true" style="--стык-сосед: var(--цвет-тёмный-фон)"></div><div class="стык стык--низ" aria-hidden="true" style="--стык-сосед: var(--цвет-тёмный-фон)"></div>
+<div class="блок__внутри">
+  <div class="мастера__шапка">
+    <p class="кикер">О нас · мастера · производство</p>
+    <h2>Керамику делают руки мастеров</h2>
+    <p class="лид">Гончарное производство в Гавриловом Яме работает с 2007 года: от замеса глины до обжига в печи — на одном месте</p>
+  </div>
+  <ol class="этапы">
+    <li class="этап">
+      <figure class="фото этап__арка"><img src="img/glina.webp" alt="Глиняный карьер: срез тёмно-красной глины, из которой делают керамику" loading="lazy" decoding="async" width="1400" height="1050"></figure>
+      <div class="этап__текст">
+        <span class="этап__номер">1</span>
+        <b class="этап__название">Разнообразие глин и подготовка к работе</b>
+        <p class="этап__подпись">Подбор и замес</p>
+      </div>
+    </li>
+    <li class="этап">
+      <figure class="фото этап__арка этап__арка--мастер"><img src="img/master-krug.webp" alt="Мастер у гончарного круга формует руками изделие из глины" loading="lazy" decoding="async" width="1200" height="1947"></figure>
+      <div class="этап__текст">
+        <span class="этап__номер">2</span>
+        <b class="этап__название">Искусство работы гончара</b>
+        <p class="этап__подпись">Гончарный круг и ручная работа</p>
+      </div>
+    </li>
+    <li class="этап">
+      <figure class="фото этап__арка"><img src="img/rospis.webp" alt="Расписные керамические вазы с растительным орнаментом на полке цеха" loading="lazy" decoding="async" width="1400" height="1050"></figure>
+      <div class="этап__текст">
+        <span class="этап__номер">3</span>
+        <b class="этап__название">Способы и технологии декорирования</b>
+      </div>
+    </li>
+    <li class="этап">
+      <figure class="фото этап__арка этап__арка--печь"><img src="img/00-pech.webp" alt="Парк печей: глиняные изделия, сложенные в печи для обжига" loading="lazy" decoding="async" width="1400" height="1946"></figure>
+      <div class="этап__текст">
+        <span class="этап__номер">4</span>
+        <b class="этап__название">Виды обжига изделий</b>
+        <p class="этап__подпись">Обжиг в печи, парк печей</p>
+      </div>
+    </li>
+    <li class="этап">
+      <figure class="фото этап__арка"><img src="img/izdelie-krupno.webp" alt="Готовое изделие: крупный коричневый керамический горшок с орнаментом" loading="lazy" decoding="async" width="1400" height="1867"></figure>
+      <div class="этап__текст">
+        <span class="этап__номер">5</span>
+        <b class="этап__название">Разнообразие готовых изделий</b>
+        <p class="этап__подпись">Проверка и выставка</p>
+      </div>
+    </li>
+  </ol>
+  <div class="мастера__кнопка"><a class="кнопка" href="https://vk.me/po_gardens_of_aurica">Записаться на экскурсию</a></div>
+</div>
+</section>
+<section class="блок блок--о-себе тёмный" id="экран-05" data-тип="о-себе" data-вёрстка="своя"><div class="стык стык--верх" aria-hidden="true" style="--стык-сосед: var(--цвет-тёмный-фон-2, var(--цвет-тёмный-фон))"></div><div class="стык стык--низ" aria-hidden="true" style="--стык-сосед: var(--цвет-тёмный-фон-2, var(--цвет-тёмный-фон))"></div>
+<div class="блок__внутри">
+  <div class="секция__шапка">
+    <p class="кикер">О нас · события · история</p>
+    <h2>События и история Садов Аурики</h2>
+    <p class="секция__лид">Праздники для гостей и дровяной обжиг с мастерами — на производстве в Гавриловом Яме с 2007 года</p>
+  </div>
+
+  <h3 class="подзаголовок-блока">Афиша</h3>
+  <div class="афиша">
+    <article class="главная-встреча">
+      <p class="главная-встреча__метка"><svg class="иконка" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="3" y="5" width="18" height="16" rx="2"/>
+  <path d="M3 10h18M8 3v4M16 3v4"/>
+</svg>Ближайшая встреча</p>
+      <h3>Сборные экскурсии</h3>
+      <p class="главная-встреча__когда">25 октября · 12:00</p>
+      <p class="главная-встреча__пояснение">Запись не нужна — можно присоединиться к другим гостям</p>
+    </article>
+    <div class="афиша__события">
+      <article class="карточка событие"><svg class="иконка" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/>
+</svg><h3>День рождения в «Садах Аурики»</h3><p>Даты уточняются</p></article>
+      <article class="карточка событие"><svg class="иконка" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M9 15L19 5l2 2-10 10"/>
+  <path d="M4 20c2-1 2-5 5-5 1 0 2 1 2 2 0 3-4 3-7 3z"/>
+</svg><h3>Глиняный антистресс, или Чего хотят женщины</h3><p>Даты уточняются</p></article>
+      <article class="карточка событие"><svg class="иконка" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1.1 5.9L12 16.9l-5.3 2.8 1.1-5.9-4.3-4.1 5.9-.8L12 3.5z"/>
+</svg><h3>Яркая осень в «Садах Аурики»</h3><p>Даты уточняются</p></article>
+      <article class="карточка событие"><svg class="иконка" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="9" cy="8" r="3.5"/>
+  <circle cx="17" cy="9" r="2.5"/>
+  <path d="M3 20a6 6 0 0 1 12 0M15 20a4 4 0 0 1 6 0"/>
+</svg><h3>Интерактивная программа «Дача-пати»</h3><p>Даты уточняются</p></article>
+    </div>
+  </div>
+  <div class="запись"><a class="кнопка" href="https://vk.me/po_gardens_of_aurica">Записаться на событийную экскурсию</a></div>
+
+  <h3 class="подзаголовок-блока">История</h3>
+  <div class="история">
+    <article class="карточка история__карточка">
+      <figure class="фото арка"><img src="img/istoriya-sobstvennik.webp" alt="Собственник производства стоит у большой вазы с эмблемой «Сады Аурики» в парке" loading="lazy" decoding="async" width="680" height="640"></figure>
+      <h4>История производства «Сады Аурики»</h4>
+    </article>
+    <article class="карточка история__карточка">
+      <figure class="фото арка"><img src="img/simpozium.webp" alt="Высокие глиняные вазы и скульптуры с узорами на площадке международного симпозиума" loading="lazy" decoding="async" width="1400" height="1867"></figure>
+      <h4>Международные симпозиумы</h4>
+    </article>
+    <article class="карточка история__карточка">
+      <figure class="фото арка"><img src="img/vysokiy-ogon.webp" alt="Глиняная скульптура в огне на фестивале высокого огня ночью" loading="lazy" decoding="async" width="1400" height="1867"></figure>
+      <h4>Фестиваль высокого огня</h4>
+    </article>
+  </div>
+</div>
+</section>
+<section class="блок блок--вопросы-ответы тёмный второй" id="экран-06" data-тип="вопросы-ответы" data-вёрстка="своя"><div class="стык стык--верх" aria-hidden="true" style="--стык-сосед: var(--цвет-тёмный-фон)"></div><div class="стык стык--низ" aria-hidden="true" style="--стык-сосед: var(--цвет-тёмный-фон)"></div>
+<div class="блок__внутри">
+  <div class="шапка6">
+    <p class="кикер">Новости · вопросы и ответы</p>
+    <h2>Загляните в «Сады Аурики»:<br>свежие новости и ответы<br>на ваши вопросы</h2>
+    <p class="лид">Записи нашего сообщества ВКонтакте и ответы на вопросы, которые нам задают чаще всего</p>
+  </div>
+  <h3>Из сообщества ВКонтакте</h3>
+  <div class="лента-вк">
+    <article class="запись">
+      <figure class="фото"><img src="img/vk-8925.webp" alt="Жаба из керамики среди осенних листьев" width="453" height="604" loading="lazy" decoding="async"></figure>
+      <div class="запись__текст">
+        <h4>Фигура Жаба-Клава</h4>
+        <p>Осень — время для красивых фотосессий! Наша новая керамическая героиня — жаба.</p>
+        <a class="запись__ссылка" href="https://vk.ru/wall-165434624_8925" target="_blank" rel="noopener">Читать во ВКонтакте</a>
+      </div>
+    </article>
+    <article class="запись">
+      <figure class="фото"><img src="img/vk-8921b.webp" alt="Керамические вазы и композиции с растениями на полках" width="453" height="604" loading="lazy" decoding="async"></figure>
+      <div class="запись__текст">
+        <h4>Экскурсия для всех</h4>
+        <p>Приглашаем посетить гончарное производство. Ждём вас на сборные экскурсии.</p>
+        <a class="запись__ссылка" href="https://vk.ru/wall-165434624_8921" target="_blank" rel="noopener">Читать во ВКонтакте</a>
+      </div>
+    </article>
+    <article class="запись">
+      <figure class="фото"><img src="img/vk-8902.webp" alt="Керамическая фигурка-ангел с рыжими косами и зайчиком" width="453" height="604" loading="lazy" decoding="async"></figure>
+      <div class="запись__текст">
+        <h4>Керамические фигуры — ангелы</h4>
+        <p>Коллективная работа нашей пары мастеров: от «куколки» до готовой фигуры.</p>
+        <a class="запись__ссылка" href="https://vk.ru/wall-165434624_8902" target="_blank" rel="noopener">Читать во ВКонтакте</a>
+      </div>
+    </article>
+    <article class="запись">
+      <figure class="фото"><img src="img/vk-8894.webp" alt="Мастер расписывает глиняную вазу в цехе" width="453" height="604" loading="lazy" decoding="async"></figure>
+      <div class="запись__текст">
+        <h4>Рабочие моменты</h4>
+        <p>В производственных цехах всегда найдёшь что-нибудь интересное и необычное.</p>
+        <a class="запись__ссылка" href="https://vk.ru/wall-165434624_8894" target="_blank" rel="noopener">Читать во ВКонтакте</a>
+      </div>
+    </article>
+    <article class="запись">
+      <figure class="фото"><img src="img/vk-8886.webp" alt="Глиняный синий кит с маяком на спине в руках мастера" width="453" height="604" loading="lazy" decoding="async"></figure>
+      <div class="запись__текст">
+        <h4>Море зовёт, волна поёт…</h4>
+        <p>На повестке дня «морские» работы наших керамистов.</p>
+        <a class="запись__ссылка" href="https://vk.ru/wall-165434624_8886" target="_blank" rel="noopener">Читать во ВКонтакте</a>
+      </div>
+    </article>
+  </div>
+  <div class="сообщество"><a class="кнопка" href="https://vk.ru/po_gardens_of_aurica" target="_blank" rel="noopener">Перейти в сообщество ВКонтакте</a></div>
+  <h3>Частые вопросы</h3>
+  <div class="вопросы">
+    <details class="вопрос" open>
+      <summary class="вопрос__шапка"><span>Сколько стоит экскурсия?</span><svg class="вопрос__шеврон" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <div class="вопрос__тело">550 ₽ с человека (индивидуальные, до 10 человек) и 550 ₽ с участника (групповые, от 10 до 50 человек). Цены мастер-классов уточняйте при записи.</div>
+    </details>
+    <details class="вопрос">
+      <summary class="вопрос__шапка"><span>Сколько длится экскурсия?</span><svg class="вопрос__шеврон" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <div class="вопрос__тело">От 1 ч 20 мин до 1 ч 40 мин.</div>
+    </details>
+    <details class="вопрос">
+      <summary class="вопрос__шапка"><span>Как записаться?</span><svg class="вопрос__шеврон" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <div class="вопрос__тело">Выберите дату и время на странице «Экскурсии»: заявка уйдёт личным сообщением в сообщество, а время подтвердит администратор.</div>
+    </details>
+    <details class="вопрос">
+      <summary class="вопрос__шапка"><span>Когда можно приехать?</span><svg class="вопрос__шеврон" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <div class="вопрос__тело">Выходные: 10:00, 12:00, 14:00. Будни: 9:00, 11:00, 13:00, 15:00, 17:00. Другое время — по согласованию.</div>
+    </details>
+    <details class="вопрос">
+      <summary class="вопрос__шапка"><span>Где вы находитесь?</span><svg class="вопрос__шеврон" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <div class="вопрос__тело">Ярославская область, г. Гаврилов-Ям, ул. Радищева, д. 20. Схема проезда — на странице «Где купить».</div>
+    </details>
+    <details class="вопрос">
+      <summary class="вопрос__шапка"><span>Можно ли заказать изделие?</span><svg class="вопрос__шеврон" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <div class="вопрос__тело">Да, выполняем индивидуальные заказы.</div>
+    </details>
+  </div>
+</div>
+</section>
+<section class="блок блок--контакты блок--тихо тёмный" id="экран-07" data-тип="контакты" data-вёрстка="своя"><div class="стык стык--верх" aria-hidden="true" style="--стык-сосед: var(--цвет-тёмный-фон-2, var(--цвет-тёмный-фон))"></div>
+<div class="блок__внутри">
+  <div class="кн-шапка">
+    <p class="кикер">Контакты</p>
+    <h2>Ждём вас в Гаврилов-Яме</h2>
+    <p class="лид кн-лид">Позвоните, напишите во ВКонтакте или приезжайте на производство — мы на месте в рабочие дни и на выходных</p>
+  </div>
+  <div class="кн-тело">
+    <div class="кн-карточки">
+      <article class="кн-карточка">
+        <span class="кн-что">Экскурсии и спецзаказы</span>
+        <h3 class="кн-главное кн-тел"><a href="tel:+79092780053">+7 (909) 278-00-53</a></h3>
+        <p>Запись на экскурсии и мастер-классы, индивидуальные заказы</p>
+        <p class="кн-часы">Почта: <a href="mailto:89605359660@mail.ru">89605359660@mail.ru</a></p>
+        <a class="кнопка кн-залив" href="tel:+79092780053">Позвонить</a>
+      </article>
+      <article class="кн-карточка">
+        <span class="кн-что">ВКонтакте</span>
+        <h3 class="кн-главное">Личные сообщения сообщества</h3>
+        <p>Время экскурсии подтверждает администратор сообщества «Сады Аурики»</p>
+        <a class="кнопка кн-контур" href="https://vk.me/po_gardens_of_aurica" target="_blank" rel="noopener">Написать во ВКонтакте</a>
+      </article>
+      <article class="кн-карточка">
+        <span class="кн-что">Завод и магазин</span>
+        <h3 class="кн-главное">Гаврилов-Ям</h3>
+        <p>152240, Ярославская область, г. Гаврилов-Ям, ул. Радищева, д. 20</p>
+        <p class="кн-часы">Пн–Пт 9:00–18:00<br>Сб–Вс и праздничные дни 10:00–15:00</p>
+        <a class="кнопка кн-контур" href="https://yandex.ru/maps/?text=Гаврилов-Ям%2C%20ул.%20Радищева%2C%2020" target="_blank" rel="noopener">Построить маршрут</a>
+      </article>
+      <article class="кн-карточка">
+        <span class="кн-что">Склад-магазин</span>
+        <h3 class="кн-главное">Ярославль</h3>
+        <p>Московское шоссе, 9 км, стр. 18<br><a href="tel:+74852330322">+7 (4852) 33-03-22</a></p>
+        <p class="кн-часы">Пн–Пт 9:00–18:00 · Сб 10:00–16:00<br>Вс выходной</p>
+        <a class="кнопка кн-контур" href="https://садыаурики.рф" target="_blank" rel="noopener">Перейти на сайт садыаурики.рф</a>
+      </article>
+    </div>
+    <figure class="фото кн-карта">
+      <iframe class="я-карта" width="100%" height="100%" style="width:100%;height:100%" src="https://yandex.ru/map-widget/v1/?ll=39.867722%2C57.32385&amp;z=17&amp;pt=39.867722%2C57.325111%2Cpm2rdm&amp;l=map" title="Схема проезда на Яндекс.Картах: Гаврилов-Ям, ул. Радищева, 20" allowfullscreen></iframe>
+      <figcaption class="кн-подпись"><b>Схема проезда · ул. Радищева, 20</b><span>Гаврилов-Ям</span></figcaption>
+    </figure>
+  </div>
+  <div class="кн-финал">
+    <div>
+      <h3>Приезжайте посмотреть,<br>как рождается керамика</h3>
+      <p>Выберите дату и время — заявка уйдёт в сообщество «Сады Аурики»</p>
+    </div>
+    <div class="кн-действие"><a class="кнопка кнопка--главная" href="https://vk.me/po_gardens_of_aurica">Записаться на экскурсию</a></div>
+  </div>
+  <footer class="кн-подвал">
+    <span>© Сады Аурики · ООО ТД «Сады Аурики», ИНН 7627035894</span>
+    <a href="https://садыаурики.рф/politika-konfidencialnosti" target="_blank" rel="noopener">Политика конфиденциальности</a>
+    <span>Для магазинов и оптовиков — <a href="https://садыаурики.рф" target="_blank" rel="noopener">садыаурики.рф</a></span>
+  </footer>
+</div>
+</section>
+<div class="липкая-кнопка липкая-кнопка--тёмная"><a class="кнопка кнопка--главная" href="https://vk.me/po_gardens_of_aurica">Экскурсии: выбрать дату и время</a></div>
+<script>
+(function () {
+  var СПИТ = "главная-на-виду";                       // класс на body; правило сна — в стилях
+  var кнопка = document.querySelector(".первый-экран__действие .кнопка--главная");
+  if (!кнопка || !window.IntersectionObserver) { return; }
+
+  function пометить(на_виду) { document.body.classList.toggle(СПИТ, !!на_виду); }
+
+  var б = кнопка.getBoundingClientRect();
+  пометить(б.bottom > 0 && б.top < (window.innerHeight || 0));
+
+  requestAnimationFrame(function () {
+    requestAnimationFrame(function () { document.body.classList.add("панель-с-переходом"); });
+  });
+
+  new IntersectionObserver(function (записи) {
+    пометить(записи[записи.length - 1].isIntersecting);
+  }, { threshold: 0 }).observe(кнопка);
+})();
+</script>
+<script data-показ>(function () {
+  function fit() {
+    document.querySelectorAll('.шапка__слово').forEach(function (w) {
+      var b = w.querySelector('b'), i = w.querySelector('i');
+      if (!b || !i) return;
+      i.style.letterSpacing = '0px'; i.style.marginRight = '0px';
+      var gap = (b.getBoundingClientRect().width - i.getBoundingClientRect().width) / i.textContent.length;
+      i.style.letterSpacing = gap.toFixed(2) + 'px'; i.style.marginRight = (-gap).toFixed(2) + 'px';
+    });
+  }
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+  window.addEventListener('load', fit); window.addEventListener('resize', fit); fit();
+})();
+</script><script>/* логотип: ширина всегда = высота × пропорция файла, чтобы не вытягивался на любом телефоне */
+(function(){var i=document.querySelector('img.шапка__эмблема');if(!i)return;
+function f(){var r=(+i.getAttribute('width'))/(+i.getAttribute('height'));var h=i.getBoundingClientRect().height;if(h&&r){i.style.setProperty('width',(h*r)+'px','important');}}
+i.style.removeProperty('width');window.addEventListener('load',f);window.addEventListener('resize',function(){i.style.removeProperty('width');f();});if(i.complete)f();})();
+</script>
+<script src="site-improvements.js" defer></script>
+</body>
+</html>
